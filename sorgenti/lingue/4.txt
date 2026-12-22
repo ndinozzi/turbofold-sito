@@ -56,6 +56,8 @@ Windows เป็นเครื่องหมายการค้าของ
 ข้อกำหนดการใช้งาน
 ข้อมูลทางกฎหมาย
 สงวนลิขสิทธิ์
+Google Drive, Dropbox, Amazon S3
+เรียกดู คัดลอก และย้ายไฟล์บนคลาวด์ได้จากแผงเดียว TurboFold เข้าถึงไฟล์เฉพาะเมื่อคุณยินยอม และเพื่อทำสิ่งที่คุณสั่งเท่านั้น
 ## zh-Hans|简体中文
 功能
 样式
@@ -114,6 +116,8 @@ Windows 是 Microsoft 的商标。Mac 和 macOS 是 Apple 的商标。TurboFold 
 使用条款
 法律声明
 保留所有权利。
+Google Drive, Dropbox, Amazon S3
+在窗格中浏览、拷贝和移动云端文件。TurboFold 仅在你同意后访问，且只执行你要求的操作。
 ## zh-Hant|繁體中文
 功能
 樣式
@@ -172,6 +176,8 @@ Windows 是 Microsoft 的商標。Mac 和 macOS 是 Apple 的商標。TurboFold 
 使用條款
 法律聲明
 保留所有權利。
+Google Drive, Dropbox, Amazon S3
+在窗格中瀏覽、拷貝和移動雲端檔案。TurboFold 只在你同意後存取，且只執行你要求的操作。
 ## ja|日本語
 機能
 スタイル
@@ -230,6 +236,8 @@ Windows は Microsoft の商標です。Mac と macOS は Apple の商標です�
 利用規約
 法的情報
 無断転載を禁じます。
+Google Drive, Dropbox, Amazon S3
+クラウド上のファイルをペインから閲覧、コピー、移動できます。TurboFold がアクセスするのは、同意を得たうえで、指示された操作を行うときだけです。
 ## ko|한국어
 기능
 스타일
@@ -288,6 +296,8 @@ Windows는 Microsoft의 상표입니다. Mac과 macOS는 Apple의 상표입니�
 이용 약관
 법적 고지
 모든 권리 보유.
+Google Drive, Dropbox, Amazon S3
+패널에서 클라우드 파일을 탐색하고 복사하고 이동하세요. TurboFold는 사용자가 동의한 경우에만, 요청한 작업을 하기 위해서만 접근합니다.
 ## sv|Svenska
 Funktioner
 Stilar
@@ -346,6 +356,8 @@ Integritet
 Användarvillkor
 Juridisk information
 Alla rättigheter förbehållna.
+Google Drive, Dropbox, Amazon S3
+Bläddra bland, kopiera och flytta dina molnfiler från en panel. TurboFold kommer bara åt dem med ditt samtycke och bara för att göra det du ber om.
 ## da|Dansk
 Funktioner
 Stilarter
@@ -404,6 +416,8 @@ Privatliv
 Brugsvilkår
 Juridiske oplysninger
 Alle rettigheder forbeholdes.
+Google Drive, Dropbox, Amazon S3
+Gennemse, kopiér og flyt dine skyfiler fra et panel. TurboFold tilgår dem kun med dit samtykke og kun for at gøre det, du beder om.
 ## nb|Norsk
 Funksjoner
 Stiler
@@ -462,6 +476,8 @@ Personvern
 Vilkår for bruk
 Juridisk informasjon
 Alle rettigheter forbeholdt.
+Google Drive, Dropbox, Amazon S3
+Bla gjennom, kopier og flytt skyfilene dine fra et panel. TurboFold får tilgang til dem bare med ditt samtykke, og bare for å gjøre det du ber om.
 ## fi|Suomi
 Ominaisuudet
 Tyylit
@@ -520,6 +536,8 @@ Tietosuoja
 Käyttöehdot
 Oikeudelliset tiedot
 Kaikki oikeudet pidätetään.
+Google Drive, Dropbox, Amazon S3
+Selaa, kopioi ja siirrä pilvitiedostojasi paneelista. TurboFold käyttää niitä vain suostumuksellasi ja vain tehdäkseen sen, mitä pyydät.
 ## sw|Kiswahili
 Vipengele
 Mitindo
@@ -578,3 +596,5 @@ Faragha
 Masharti ya matumizi
 Taarifa za kisheria
 Haki zote zimehifadhiwa.
+Google Drive, Dropbox, Amazon S3
+Vinjari, nakili na uhamishe faili zako za wingu kutoka kwenye kidirisha. TurboFold huzifikia kwa idhini yako tu, na kufanya unachoomba tu.

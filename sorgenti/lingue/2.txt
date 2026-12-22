@@ -56,6 +56,8 @@ Ochrana soukromí
 Podmínky používání
 Právní informace
 Všechna práva vyhrazena.
+Google Drive, Dropbox, Amazon S3
+Procházejte, kopírujte a přesouvejte soubory v cloudu přímo z panelu. TurboFold k nim přistupuje jen s vaším souhlasem a jen proto, aby udělal, co chcete.
 ## sk|Slovenčina
 Funkcie
 Štýly
@@ -114,6 +116,8 @@ Ochrana súkromia
 Podmienky používania
 Právne informácie
 Všetky práva vyhradené.
+Google Drive, Dropbox, Amazon S3
+Prehliadajte, kopírujte a presúvajte súbory v cloude priamo z panela. TurboFold k nim pristupuje len s vaším súhlasom a len preto, aby urobil, čo chcete.
 ## hu|Magyar
 Funkciók
 Stílusok
@@ -172,6 +176,8 @@ Adatvédelem
 Felhasználási feltételek
 Jogi információk
 Minden jog fenntartva.
+Google Drive, Dropbox, Amazon S3
+Böngészd, másold és helyezd át a felhőben tárolt fájljaidat egy panelből. A TurboFold csak a hozzájárulásoddal fér hozzájuk, és csak azt teszi, amit kérsz.
 ## hr|Hrvatski
 Značajke
 Stilovi
@@ -230,6 +236,8 @@ Privatnost
 Uvjeti korištenja
 Pravne informacije
 Sva prava pridržana.
+Google Drive, Dropbox, Amazon S3
+Pregledavajte, kopirajte i premještajte datoteke u oblaku iz ploče. TurboFold im pristupa samo uz vaš pristanak i samo da učini ono što tražite.
 ## sr|Српски
 Могућности
 Стилови
@@ -288,6 +296,8 @@ Windows је жиг компаније Microsoft. Mac и macOS су жигови
 Услови коришћења
 Правне информације
 Сва права задржана.
+Google Drive, Dropbox, Amazon S3
+Прегледајте, копирајте и премештајте датотеке у облаку из панела. TurboFold им приступа само уз вашу сагласност и само да уради оно што тражите.
 ## bg|Български
 Функции
 Стилове
@@ -346,6 +356,8 @@ Windows е марка на Microsoft. Mac и macOS са марки на Apple. T
 Условия за ползване
 Правна информация
 Всички права запазени.
+Google Drive, Dropbox, Amazon S3
+Разглеждайте, копирайте и премествайте файловете си в облака от панел. TurboFold ги достъпва само с ваше съгласие и само за да направи това, което поискате.
 ## ru|Русский
 Возможности
 Стили
@@ -404,6 +416,8 @@ Windows — товарный знак Microsoft. Mac и macOS — товарны
 Условия использования
 Правовая информация
 Все права защищены.
+Google Drive, Dropbox, Amazon S3
+Просматривайте, копируйте и перемещайте файлы в облаке прямо из панели. TurboFold обращается к ним только с вашего согласия и только чтобы сделать то, что вы просите.
 ## uk|Українська
 Можливості
 Стилі
@@ -462,6 +476,8 @@ Windows — торговельна марка Microsoft. Mac і macOS — тор
 Умови використання
 Правова інформація
 Усі права захищено.
+Google Drive, Dropbox, Amazon S3
+Переглядайте, копіюйте й переміщуйте файли в хмарі просто з панелі. TurboFold звертається до них лише за вашою згодою й лише щоб зробити те, що ви просите.
 ## el|Ελληνικά
 Λειτουργίες
 Στιλ
@@ -520,6 +536,8 @@ FTP και SFTP
 Όροι χρήσης
 Νομικές πληροφορίες
 Με επιφύλαξη παντός δικαιώματος.
+Google Drive, Dropbox, Amazon S3
+Περιηγηθείτε, αντιγράψτε και μετακινήστε τα αρχεία σας στο cloud από ένα πλαίσιο. Το TurboFold έχει πρόσβαση μόνο με τη συγκατάθεσή σας και μόνο για να κάνει ό,τι ζητάτε.
 ## tr|Türkçe
 Özellikler
 Stiller
@@ -578,3 +596,5 @@ Gizlilik
 Kullanım koşulları
 Yasal bilgiler
 Tüm hakları saklıdır.
+Google Drive, Dropbox, Amazon S3
+Buluttaki dosyalarınıza bir panelden göz atın, onları kopyalayın ve taşıyın. TurboFold bunlara yalnızca izninizle ve yalnızca istediğinizi yapmak için erişir.
