@@ -5,6 +5,8 @@ name: Pubblica sito
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *' # ogni ora: se c'e' una nuova versione di TurboFold aggiorna il pulsante Scarica
   push:
     branches: [main]
     paths: ['sorgenti/**', 'package.json', 'package-lock.json', '.github/workflows/pubblica-sito.yml']
@@ -38,12 +40,24 @@ jobs:
           sudo apt-get install -y -qq lftp librsvg2-bin
           npm ci --ignore-scripts
       - name: Costruisce le pagine
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           node sorgenti/costruisci.mjs
           rsvg-convert anteprima.svg -o pubblica/anteprima.png
           rsvg-convert icona-touch.svg -o pubblica/icona.png
           test -s pubblica/index.html && test -s pubblica/it/index.html
+      - name: Controlla se serve pubblicare
+        id: controllo
+        run: |
+          attuale=$(curl -s -o /dev/null -w '%{redirect_url}' https://turbofold.com/scarica || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$attuale" = "$(cat ultima-versione.txt)" ]; then
+            echo "Nessuna nuova versione."; echo "serve=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "serve=si" >> "$GITHUB_OUTPUT"
+          fi
       - name: Carica su OVH
+        if: steps.controllo.outputs.serve == 'si'
         env:
           LFTP_PASSWORD: ${{ secrets.OVH_SFTP_PASSWORD }}
         run: |
