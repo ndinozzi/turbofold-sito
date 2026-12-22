@@ -1,0 +1,58 @@
+# Costruisce il sito e lo pubblica su turbofold.com (hosting OVH, via SFTP).
+# Parte a ogni modifica sul ramo main, oppure a mano: Actions > Pubblica sito > Run workflow.
+# Segreto richiesto: OVH_SFTP_PASSWORD = password FTP dell'utente turbofu
+name: Pubblica sito
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['sorgenti/**', 'package.json', 'package-lock.json', '.github/workflows/pubblica-sito.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pubblica-sito
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OVH_HOST: ftp.cluster129.hosting.ovh.net
+      OVH_USER: turbofu
+      OVH_DIR: www
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Installa gli strumenti
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq lftp librsvg2-bin
+          npm ci --ignore-scripts
+      - name: Costruisce le pagine
+        run: |
+          node sorgenti/costruisci.mjs
+          rsvg-convert anteprima.svg -o pubblica/anteprima.png
+          rsvg-convert icona-touch.svg -o pubblica/icona.png
+          test -s pubblica/index.html && test -s pubblica/it/index.html
+      - name: Carica su OVH
+        env:
+          LFTP_PASSWORD: ${{ secrets.OVH_SFTP_PASSWORD }}
+        run: |
+          if [ -z "$LFTP_PASSWORD" ]; then echo "::error::Manca il segreto OVH_SFTP_PASSWORD."; exit 1; fi
+          # Sovrascrive i file con lo stesso nome; non cancella mai nulla dal server.
+          lftp --norc -c "
+            set cmd:fail-exit yes;
+            set sftp:auto-confirm yes;
+            set net:max-retries 3; set net:timeout 30;
+            open --env-password -u $OVH_USER sftp://$OVH_HOST;
+            mirror --reverse --verbose=1 --parallel=3 --no-perms pubblica $OVH_DIR
+          "

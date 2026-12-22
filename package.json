@@ -1,0 +1,10 @@
+{
+  "name": "turbofold-sito",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node sorgenti/costruisci.mjs" },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2"
+  }
+}
