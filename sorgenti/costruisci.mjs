@@ -111,7 +111,7 @@ if (!/^[^@\s]+@[^@\s]+\.\w+$/.test(TIT.email)) {
   if (!process.env.BOZZA) throw new Error('manca l\'email di contatto in sorgenti/documenti/titolare.json');
   TIT.email = '';
 }
-const DOC = [['privacy', 'privacy', 'privacy', 'pri'], ['condizioni', 'condizioni', 'terms', 'ter'], ['note', 'note-legali', 'legal', 'not']];
+const DOC = [['privacy', 'privacy', 'privacy', 'pri'], ['condizioni', 'condizioni', 'terms', 'ter'], ['note', 'note-legali', 'legal', 'not'], ['assistenza', 'assistenza', 'support', '']];
 const inLinea = (s) => esc(s)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/\[([^\]]+)\]\((https:[^)]+)\)/g, '<a href="$2">$1</a>');
@@ -167,7 +167,7 @@ for (const lg of ['it', 'en']) {
 <main class="doc-w doc-a">
 ${testo}
 </main>
-<footer class="doc-f"><div class="doc-w"><nav aria-label="${T.not}">${DOC.map((x) => `<a href="${via(x, lg)}"${x === d ? ' aria-current="page"' : ''}>${esc(T[x[3]])}</a>`).join('')}</nav><p>© 2026 ${TIT.nome}. ${T.dir}</p></div></footer>
+<footer class="doc-f"><div class="doc-w"><nav aria-label="${T.not}">${DOC.map((x) => `<a href="${via(x, lg)}"${x === d ? ' aria-current="page"' : ''}>${esc(x[3] ? T[x[3]] : it ? 'Assistenza' : 'Support')}</a>`).join('')}</nav><p>© 2026 ${TIT.nome}. ${T.dir}</p></div></footer>
 </body>
 </html>
 `);
