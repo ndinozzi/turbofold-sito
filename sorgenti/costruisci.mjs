@@ -114,11 +114,20 @@ fs.writeFileSync(path.join(QUI, '..', 'icona-touch.svg'), `<svg xmlns="http://ww
 fs.writeFileSync(path.join(QUI, '..', 'anteprima.svg'), `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs>${grad}</defs><rect width="1200" height="630" fill="#011638"/><g transform="translate(430 -270) scale(2.9)">${T}</g><g transform="translate(80 285) scale(1.48)" fill="#fff" fill-rule="evenodd">${scritta}</g></svg>`);
 scrivi('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITO}/sitemap.xml\n`);
 scrivi('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${LINGUE.map((l) => `<url><loc>${SITO}/${l.code}/</loc></url>`).join('\n')}\n</urlset>\n`);
+/* Download diretto: turbofold.com/scarica rinvia al .dmg dell'ultima versione pubblicata */
+const RILASCI = 'https://api.github.com/repos/ndinozzi/TurboFold-aggiornamenti/releases/latest';
+const risposta = await fetch(RILASCI, { headers: { accept: 'application/vnd.github+json', 'user-agent': 'turbofold-sito', ...(process.env.GITHUB_TOKEN ? { authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {}) } });
+if (!risposta.ok) throw new Error('GitHub non risponde: ' + risposta.status);
+const dmg = ((await risposta.json()).assets || []).map((a) => a.browser_download_url).find((u) => u.endsWith('.dmg'));
+if (!/^https:\/\/github\.com\/ndinozzi\/TurboFold-aggiornamenti\/releases\/download\/[\w./-]+\.dmg$/.test(dmg || '')) throw new Error('nessun .dmg nell\'ultima versione');
+fs.writeFileSync(path.join(QUI, '..', 'ultima-versione.txt'), dmg);
+console.log('Download: ' + dmg);
 scrivi('.htaccess', `DirectoryIndex index.html
 ErrorDocument 404 /index.html
 AddDefaultCharset utf-8
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteRule ^scarica/?$ ${dmg} [R=302,L]
 RewriteCond %{SERVER_PORT} =80
 RewriteRule ^ https://turbofold.com%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\\. [NC]
