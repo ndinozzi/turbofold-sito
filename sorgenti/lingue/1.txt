@@ -52,6 +52,10 @@ Il contributo è facoltativo e non sblocca funzioni.
 Lingua
 Windows è un marchio di Microsoft. Mac e macOS sono marchi di Apple. TurboFold non è affiliato a nessuna delle due.
 Prova: fo, *.pdf oppure D:
+Privacy
+Condizioni d'uso
+Note legali
+Tutti i diritti riservati.
 ## en|English
 Features
 Styles
@@ -106,6 +110,10 @@ Contributing is optional and doesn't unlock any features.
 Language
 Windows is a trademark of Microsoft. Mac and macOS are trademarks of Apple. TurboFold is not affiliated with either company.
 Try: fo, *.pdf or D:
+Privacy
+Terms of use
+Legal notice
+All rights reserved.
 ## es|Español
 Funciones
 Estilos
@@ -160,6 +168,10 @@ La aportación es opcional y no desbloquea funciones.
 Idioma
 Windows es una marca de Microsoft. Mac y macOS son marcas de Apple. TurboFold no está afiliado a ninguna de las dos.
 Prueba: fo, *.pdf o D:
+Privacidad
+Condiciones de uso
+Aviso legal
+Todos los derechos reservados.
 ## pt|Português
 Recursos
 Estilos
@@ -214,6 +226,10 @@ A contribuição é opcional e não desbloqueia recursos.
 Idioma
 Windows é uma marca da Microsoft. Mac e macOS são marcas da Apple. O TurboFold não é afiliado a nenhuma das duas.
 Tente: fo, *.pdf ou D:
+Privacidade
+Termos de uso
+Aviso legal
+Todos os direitos reservados.
 ## fr|Français
 Fonctions
 Styles
@@ -268,6 +284,10 @@ La contribution est facultative et ne débloque aucune fonction.
 Langue
 Windows est une marque de Microsoft. Mac et macOS sont des marques d’Apple. TurboFold n’est affilié à aucune des deux.
 Essayez : fo, *.pdf ou D:
+Confidentialité
+Conditions d'utilisation
+Mentions légales
+Tous droits réservés.
 ## de|Deutsch
 Funktionen
 Stile
@@ -322,6 +342,10 @@ Der Beitrag ist freiwillig und schaltet keine Funktionen frei.
 Sprache
 Windows ist eine Marke von Microsoft. Mac und macOS sind Marken von Apple. TurboFold ist mit keinem der beiden Unternehmen verbunden.
 Probier: fo, *.pdf oder D:
+Datenschutz
+Nutzungsbedingungen
+Rechtliche Hinweise
+Alle Rechte vorbehalten.
 ## nl|Nederlands
 Functies
 Stijlen
@@ -376,6 +400,10 @@ Bijdragen is optioneel en ontgrendelt geen functies.
 Taal
 Windows is een merk van Microsoft. Mac en macOS zijn merken van Apple. TurboFold is aan geen van beide verbonden.
 Probeer: fo, *.pdf of D:
+Privacy
+Gebruiksvoorwaarden
+Juridische informatie
+Alle rechten voorbehouden.
 ## ca|Català
 Funcions
 Estils
@@ -430,6 +458,10 @@ L’aportació és opcional i no desbloqueja funcions.
 Idioma
 Windows és una marca de Microsoft. Mac i macOS són marques d’Apple. TurboFold no està afiliat a cap de les dues.
 Prova: fo, *.pdf o D:
+Privadesa
+Condicions d'ús
+Avís legal
+Tots els drets reservats.
 ## ro|Română
 Funcții
 Stiluri
@@ -484,6 +516,10 @@ Contribuția este opțională și nu deblochează funcții.
 Limbă
 Windows este o marcă Microsoft. Mac și macOS sunt mărci Apple. TurboFold nu este afiliat cu niciuna dintre ele.
 Încearcă: fo, *.pdf sau D:
+Confidențialitate
+Termeni de utilizare
+Informații legale
+Toate drepturile rezervate.
 ## pl|Polski
 Funkcje
 Style
@@ -538,3 +574,7 @@ Wsparcie jest dobrowolne i nie odblokowuje żadnych funkcji.
 Język
 Windows jest znakiem towarowym firmy Microsoft. Mac i macOS są znakami towarowymi firmy Apple. TurboFold nie jest powiązany z żadną z nich.
 Spróbuj: fo, *.pdf lub D:
+Prywatność
+Warunki korzystania
+Informacje prawne
+Wszelkie prawa zastrzeżone.

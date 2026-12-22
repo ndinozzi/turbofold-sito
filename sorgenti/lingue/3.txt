@@ -52,6 +52,10 @@ TurboFold مجاني.
 اللغة
 Windows علامة تجارية لشركة Microsoft. وMac وmacOS علامتان تجاريتان لشركة Apple. لا ينتسب TurboFold إلى أي منهما.
 جرّب: fo أو *.pdf أو D:
+الخصوصية
+شروط الاستخدام
+إشعار قانوني
+جميع الحقوق محفوظة.
 ## he|עברית
 תכונות
 סגנונות
@@ -106,6 +110,10 @@ TurboFold הוא חינמי.
 שפה
 Windows הוא סימן מסחרי של Microsoft. ‏Mac ו-macOS הם סימנים מסחריים של Apple. ‏TurboFold אינו קשור לאף אחת מהן.
 נסו: fo, *.pdf או D:
+פרטיות
+תנאי שימוש
+מידע משפטי
+כל הזכויות שמורות.
 ## fa|فارسی
 امکانات
 سبک‌ها
@@ -160,6 +168,10 @@ TurboFold رایگان است.
 زبان
 Windows نشان تجاری Microsoft است. Mac و macOS نشان‌های تجاری Apple هستند. TurboFold به هیچ‌کدام وابسته نیست.
 امتحان کنید: fo، *.pdf یا D:
+حریم خصوصی
+شرایط استفاده
+اطلاعات حقوقی
+تمامی حقوق محفوظ است.
 ## ur|اردو
 خصوصیات
 انداز
@@ -214,6 +226,10 @@ TurboFold مفت ہے۔
 زبان
 Windows، Microsoft کا ٹریڈ مارک ہے۔ Mac اور macOS، Apple کے ٹریڈ مارک ہیں۔ TurboFold کا دونوں میں سے کسی سے تعلق نہیں۔
 آزمائیں: fo، *.pdf یا D:
+رازداری
+استعمال کی شرائط
+قانونی معلومات
+جملہ حقوق محفوظ ہیں۔
 ## hi|हिन्दी
 सुविधाएँ
 स्टाइल
@@ -268,6 +284,10 @@ TurboFold मुफ़्त है।
 भाषा
 Windows, Microsoft का ट्रेडमार्क है। Mac और macOS, Apple के ट्रेडमार्क हैं। TurboFold का दोनों में से किसी से संबंध नहीं है।
 आज़माएँ: fo, *.pdf या D:
+गोपनीयता
+उपयोग की शर्तें
+कानूनी जानकारी
+सर्वाधिकार सुरक्षित।
 ## bn|বাংলা
 ফিচার
 স্টাইল
@@ -322,6 +342,10 @@ TurboFold বিনামূল্যে।
 ভাষা
 Windows, Microsoft-এর ট্রেডমার্ক। Mac ও macOS, Apple-এর ট্রেডমার্ক। TurboFold কোনোটির সঙ্গেই যুক্ত নয়।
 চেষ্টা করুন: fo, *.pdf বা D:
+গোপনীয়তা
+ব্যবহারের শর্তাবলি
+আইনি তথ্য
+সর্বস্বত্ব সংরক্ষিত।
 ## id|Bahasa Indonesia
 Fitur
 Gaya
@@ -376,6 +400,10 @@ Kontribusi bersifat opsional dan tidak membuka fitur apa pun.
 Bahasa
 Windows adalah merek dagang Microsoft. Mac dan macOS adalah merek dagang Apple. TurboFold tidak berafiliasi dengan keduanya.
 Coba: fo, *.pdf atau D:
+Privasi
+Ketentuan penggunaan
+Informasi hukum
+Hak cipta dilindungi undang-undang.
 ## ms|Bahasa Melayu
 Ciri
 Gaya
@@ -430,6 +458,10 @@ Sumbangan adalah pilihan dan tidak membuka sebarang ciri.
 Bahasa
 Windows ialah tanda dagangan Microsoft. Mac dan macOS ialah tanda dagangan Apple. TurboFold tidak bergabung dengan mana-mana daripadanya.
 Cuba: fo, *.pdf atau D:
+Privasi
+Terma penggunaan
+Maklumat undang-undang
+Hak cipta terpelihara.
 ## fil|Filipino
 Mga feature
 Mga estilo
@@ -484,6 +516,10 @@ Opsyonal ang pag-ambag at walang ina-unlock na feature.
 Wika
 Trademark ng Microsoft ang Windows. Mga trademark ng Apple ang Mac at macOS. Walang kaugnayan ang TurboFold sa alinman sa dalawa.
 Subukan: fo, *.pdf o D:
+Privacy
+Mga tuntunin ng paggamit
+Legal na impormasyon
+Nakalaan ang lahat ng karapatan.
 ## vi|Tiếng Việt
 Tính năng
 Phong cách
@@ -538,3 +574,7 @@ Việc đóng góp là tùy chọn và không mở khóa tính năng nào.
 Ngôn ngữ
 Windows là nhãn hiệu của Microsoft. Mac và macOS là nhãn hiệu của Apple. TurboFold không liên kết với công ty nào trong hai công ty này.
 Thử: fo, *.pdf hoặc D:
+Quyền riêng tư
+Điều khoản sử dụng
+Thông tin pháp lý
+Bảo lưu mọi quyền.

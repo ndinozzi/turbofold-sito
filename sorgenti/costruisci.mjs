@@ -9,7 +9,7 @@ const scrivi = (f, s) => { const p = path.join(OUT, f); fs.mkdirSync(path.dirnam
 fs.rmSync(OUT, { recursive: true, force: true });
 
 /* Lingue: ogni blocco «## codice|Nome» ha una riga per ogni chiave, nello stesso ordine */
-const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph'.split(' ');
+const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir'.split(' ');
 const DESTRA = ['ar', 'he', 'fa', 'ur'];
 const LINGUE = fs.readdirSync(path.join(QUI, 'lingue')).sort().flatMap((f) => leggi('lingue/' + f).split(/^## /m).slice(1)).map((b) => {
   const [testa, ...righe] = b.trimEnd().split('\n'), [code, name] = testa.split('|'), rtl = DESTRA.includes(code);
@@ -105,6 +105,75 @@ ${alterne}
 for (const l of LINGUE) scrivi(`${l.code}/index.html`, pagina(l, false));
 scrivi('index.html', pagina(LINGUE.find((l) => l.code === 'en'), true));
 
+/* Documenti: sorgenti/documenti/*.md, in italiano e in inglese. Dati del titolare in titolare.json */
+const TIT = JSON.parse(leggi('documenti/titolare.json'));
+if (!/^[^@\s]+@[^@\s]+\.\w+$/.test(TIT.email)) {
+  if (!process.env.BOZZA) throw new Error('manca l\'email di contatto in sorgenti/documenti/titolare.json');
+  TIT.email = '';
+}
+const DOC = [['privacy', 'privacy', 'privacy', 'pri'], ['condizioni', 'condizioni', 'terms', 'ter'], ['note', 'note-legali', 'legal', 'not']];
+const inLinea = (s) => esc(s)
+  .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/\[([^\]]+)\]\((https:[^)]+)\)/g, '<a href="$2">$1</a>');
+const daMd = (s) => s.trim().split(/\n\s*\n|\n(?=- )|(?<=^#.*)\n/m).map((b) => b.trim()).filter(Boolean).reduce((o, b) => {
+  const m = b.match(/^(#{1,2}|-) ([\s\S]*)$/);
+  if (m && m[1] === '-') { const u = o[o.length - 1]; if (u && u[0] === 'ul') u[1].push(m[2]); else o.push(['ul', [m[2]]]); } else o.push(m ? ['h' + m[1].length, m[2]] : ['p', b]);
+  return o;
+}, []).map(([t, x]) => (t === 'ul' ? `<ul>${x.map((y) => `<li>${inLinea(y)}</li>`).join('')}</ul>` : `<${t}>${inLinea(x)}</${t}>`)).join('\n');
+const pezzo = (re) => corpo.match(re)[0].replace(/\{\{ logoEdge \}\}/g, 'rgba(255,255,255,.22)');
+const MARCHIO = pezzo(/<svg viewBox="-12 -12 364 310"[\s\S]*?<\/svg>/) + pezzo(/<svg class="tf-wd"[\s\S]*?<\/svg>/).replace(/fill="#011638"/g, 'fill="#FFFFFF"');
+const stileDoc = `${carattere}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+.doc-body{margin:0;background:#F4F9FD;color:#011638;font:400 18px/1.7 Manrope,system-ui,sans-serif}
+.doc-t{background:#011638;color:#fff}.doc-w{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.doc-n{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;min-height:76px}.doc-n a,.doc-f a{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:#DCE8F5;font-size:16px;text-decoration:none}
+.doc-n a:hover,.doc-f a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}.doc-n .doc-s{flex:1}.doc-f [aria-current]{color:#18CBFC;font-weight:700}
+.doc-a{max-width:816px;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(56px,7vw,96px)}
+.doc-a h1{margin:0 0 20px;font-size:clamp(36px,5vw,60px);line-height:1.12;font-weight:800;letter-spacing:-.03em}
+.doc-a h2{margin:52px 0 14px;font-size:clamp(23px,2.4vw,28px);line-height:1.3;font-weight:800;letter-spacing:-.015em}
+.doc-a p{margin:0 0 16px;text-wrap:pretty;overflow-wrap:anywhere}.doc-a ul{margin:0 0 16px;padding-left:22px}.doc-a li{margin:0 0 8px;padding-left:4px}.doc-a li::marker{color:#0B4FB3}
+.doc-a a{color:#0B4FB3;text-underline-offset:4px}.doc-a a:hover{color:#011638}.doc-a mark{background:#FFD84D;color:#011638;padding:0 6px;border-radius:4px;font-weight:700}
+.doc-f{background:#011638;color:#B4C6DC;padding:32px 0 40px;font-size:14px}.doc-f nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:12px}.doc-f p{margin:0}
+a:focus-visible{outline:3px solid #18CBFC;outline-offset:3px;border-radius:4px}
+`;
+scrivi('documenti.css', stileDoc);
+const indirizzi = [];
+for (const lg of ['it', 'en']) {
+  const it = lg === 'it', via = (x, y) => `/${y}/${y === 'it' ? x[1] : x[2]}/`, T = LINGUE.find((l) => l.code === lg).t;
+  for (const d of DOC) {
+    const mail = TIT.email ? `<a href="mailto:${TIT.email}">${TIT.email}</a>` : `<mark>${it ? 'email da indicare' : 'email to be added'}</mark>`;
+    const testo = daMd(leggi(`documenti/${d[0]}.${lg}.md`).replace(/\{nome\}/g, TIT.nome).replace(/\{luogo\}/g, TIT['luogo_' + lg]).replace(/\{data\}/g, TIT['data_' + lg])).replace(/\{email\}/g, mail);
+    const titolo = testo.match(/<h1>(.*?)<\/h1>/)[1], descr = testo.match(/<p>(.*?)<\/p>/)[1].replace(/<[^>]+>/g, '');
+    const altra = it ? 'en' : 'it', url = SITO + via(d, lg);
+    indirizzi.push(url);
+    scrivi(via(d, lg).slice(1) + 'index.html', `<!doctype html>
+<html lang="${lg}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${titolo} · TurboFold</title>
+<meta name="description" content="${descr}">
+<link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="it" href="${SITO}${via(d, 'it')}">
+<link rel="alternate" hreflang="en" href="${SITO}${via(d, 'en')}">
+<link rel="alternate" hreflang="x-default" href="${SITO}${via(d, 'en')}">
+<meta name="theme-color" content="#011638">
+<link rel="icon" href="/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icona.png">
+<link rel="stylesheet" href="/documenti.css?v=${v(stileDoc)}">
+</head>
+<body class="doc-body">
+<header class="doc-t"><div class="doc-w doc-n"><a href="/${lg}/" aria-label="TurboFold">${MARCHIO}</a><span class="doc-s"></span><a href="${via(d, altra)}" hreflang="${altra}" lang="${altra}">${it ? 'English' : 'Italiano'}</a></div></header>
+<main class="doc-w doc-a">
+${testo}
+</main>
+<footer class="doc-f"><div class="doc-w"><nav aria-label="${T.not}">${DOC.map((x) => `<a href="${via(x, lg)}"${x === d ? ' aria-current="page"' : ''}>${esc(T[x[3]])}</a>`).join('')}</nav><p>© 2026 ${TIT.nome}. ${T.dir}</p></div></footer>
+</body>
+</html>
+`);
+  }
+}
+
 const grad = '<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="69" y1="115" x2="248" y2="204"><stop stop-color="#00F3EC"/><stop offset=".34" stop-color="#18CBFC"/><stop offset=".69" stop-color="#509CFF"/><stop offset="1" stop-color="#8989FF"/></linearGradient>';
 const T = '<path fill="url(#g)" d="M56 157L86 115Q91 108 102 108H278L248 151Q243 158 233 158H205L183 272Q180 286 166 286H116L141 158H56Z"/>';
 const cartella = '<path fill="#011638" d="M0 56C0 25 25 0 56 0H128Q140 0 148 9L165 28Q172 36 183 36H309C326 36 340 50 340 67V248C340 269 323 286 302 286H38C17 286 0 269 0 248Z"/>';
@@ -113,7 +182,7 @@ scrivi('icona.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -39 36
 fs.writeFileSync(path.join(QUI, '..', 'icona-touch.svg'), `<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="7 37 320 320"><defs>${grad}</defs><rect x="7" y="37" width="320" height="320" fill="#011638"/>${T}</svg>`);
 fs.writeFileSync(path.join(QUI, '..', 'anteprima.svg'), `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><defs>${grad}</defs><rect width="1200" height="630" fill="#011638"/><g transform="translate(430 -270) scale(2.9)">${T}</g><g transform="translate(80 285) scale(1.48)" fill="#fff" fill-rule="evenodd">${scritta}</g></svg>`);
 scrivi('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITO}/sitemap.xml\n`);
-scrivi('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${LINGUE.map((l) => `<url><loc>${SITO}/${l.code}/</loc></url>`).join('\n')}\n</urlset>\n`);
+scrivi('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...LINGUE.map((l) => `${SITO}/${l.code}/`), ...indirizzi].map((u) => `<url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 /* Download diretto: turbofold.com/scarica rinvia al .dmg dell'ultima versione pubblicata */
 const RILASCI = 'https://api.github.com/repos/ndinozzi/TurboFold-aggiornamenti/releases/latest';
 const risposta = await fetch(RILASCI, { headers: { accept: 'application/vnd.github+json', 'user-agent': 'turbofold-sito', ...(process.env.GITHUB_TOKEN ? { authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {}) } });
