@@ -66,12 +66,17 @@ scrivi('app.js', app); scrivi('stile.css', stile);
 const pulisci = (s) => s.replace(/[\u2066\u2069]/g, '');
 const alterne = LINGUE.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${SITO}/${l.code}/">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITO}/">`;
 const SCEGLI = `<script>(function(){var L=${JSON.stringify(LINGUE.map((l) => l.code))},A={no:'nb',nn:'nb',tl:'fil','in':'id',iw:'he',bs:'hr',sh:'hr',gl:'es'},c='',i,p,n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en'];try{c=localStorage.getItem('turbofold.lingua')||''}catch(e){}if(L.indexOf(c)<0){c='';for(i=0;i<n.length&&!c;i++){p=n[i].toLowerCase().split('-');if(p[0]==='zh'||p[0]==='yue')c=/hant|tw|hk|mo/.test(n[i].toLowerCase())?'zh-Hant':'zh-Hans';else{p=A[p[0]]||p[0];if(L.indexOf(p)>=0)c=p}}}location.replace('/'+(c||'en')+'/'+location.hash)})()</script>\n`;
+/* Titolo e descrizione per i motori di ricerca; le altre lingue usano i testi della pagina */
+const GOOGLE = {
+  it: ['TurboFold: file manager gratuito per Mac a due pannelli', 'Il file manager gratuito per Mac in stile Esplora file di Windows: lettere ai dischi, due pannelli, schede, sincronizzazione cartelle, FTP e SFTP.'],
+  en: ['TurboFold: free dual-pane file manager for Mac', 'A free file manager for Mac in the style of Windows File Explorer: drive letters, two panes, tabs, folder sync, batch rename, FTP and SFTP.'],
+};
 function pagina(l, radice) {
   const elenco = LINGUE.map((x) => (x.code === l.code ? x : { code: x.code, name: x.name, rtl: x.rtl }));
   const p = new Component({ startLang: l.code });
   p.setState = () => {};
   const html = disegna(modello, p.renderVals(), []);
-  const titolo = 'TurboFold · ' + pulisci(l.t.h1), descr = pulisci(l.t.sub), url = `${SITO}/${l.code}/`;
+  const [titolo, descr] = GOOGLE[l.code] || ['TurboFold · ' + pulisci(l.t.h1), pulisci(l.t.sub)], url = `${SITO}/${l.code}/`;
   return `<!doctype html>
 <html lang="${l.code}" dir="${l.rtl ? 'rtl' : 'ltr'}">
 <head>
