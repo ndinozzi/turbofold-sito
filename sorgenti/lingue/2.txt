@@ -52,6 +52,10 @@ Příspěvek je nepovinný a neodemyká žádné funkce.
 Jazyk
 Windows je ochranná známka společnosti Microsoft. Mac a macOS jsou ochranné známky společnosti Apple. TurboFold není spojen s žádnou z nich.
 Zkuste: fo, *.pdf nebo D:
+Ochrana soukromí
+Podmínky používání
+Právní informace
+Všechna práva vyhrazena.
 ## sk|Slovenčina
 Funkcie
 Štýly
@@ -106,6 +110,10 @@ Príspevok je nepovinný a neodomyká žiadne funkcie.
 Jazyk
 Windows je ochranná známka spoločnosti Microsoft. Mac a macOS sú ochranné známky spoločnosti Apple. TurboFold nie je spojený so žiadnou z nich.
 Skúste: fo, *.pdf alebo D:
+Ochrana súkromia
+Podmienky používania
+Právne informácie
+Všetky práva vyhradené.
 ## hu|Magyar
 Funkciók
 Stílusok
@@ -160,6 +168,10 @@ A hozzájárulás nem kötelező, és nem old fel funkciókat.
 Nyelv
 A Windows a Microsoft védjegye. A Mac és a macOS az Apple védjegye. A TurboFold egyikükkel sem áll kapcsolatban.
 Próbáld: fo, *.pdf vagy D:
+Adatvédelem
+Felhasználási feltételek
+Jogi információk
+Minden jog fenntartva.
 ## hr|Hrvatski
 Značajke
 Stilovi
@@ -214,6 +226,10 @@ Prilog nije obavezan i ne otključava značajke.
 Jezik
 Windows je žig tvrtke Microsoft. Mac i macOS žigovi su tvrtke Apple. TurboFold nije povezan ni s jednom od njih.
 Isprobaj: fo, *.pdf ili D:
+Privatnost
+Uvjeti korištenja
+Pravne informacije
+Sva prava pridržana.
 ## sr|Српски
 Могућности
 Стилови
@@ -268,6 +284,10 @@ TurboFold је бесплатан.
 Језик
 Windows је жиг компаније Microsoft. Mac и macOS су жигови компаније Apple. TurboFold није повезан ни са једном од њих.
 Пробај: fo, *.pdf или D:
+Приватност
+Услови коришћења
+Правне информације
+Сва права задржана.
 ## bg|Български
 Функции
 Стилове
@@ -322,6 +342,10 @@ TurboFold е безплатен.
 Език
 Windows е марка на Microsoft. Mac и macOS са марки на Apple. TurboFold не е свързан с нито една от двете компании.
 Опитай: fo, *.pdf или D:
+Поверителност
+Условия за ползване
+Правна информация
+Всички права запазени.
 ## ru|Русский
 Возможности
 Стили
@@ -376,6 +400,10 @@ TurboFold бесплатный.
 Язык
 Windows — товарный знак Microsoft. Mac и macOS — товарные знаки Apple. TurboFold не связан ни с одной из этих компаний.
 Попробуйте: fo, *.pdf или D:
+Конфиденциальность
+Условия использования
+Правовая информация
+Все права защищены.
 ## uk|Українська
 Можливості
 Стилі
@@ -430,6 +458,10 @@ TurboFold безкоштовний.
 Мова
 Windows — торговельна марка Microsoft. Mac і macOS — торговельні марки Apple. TurboFold не пов’язаний із жодною з цих компаній.
 Спробуйте: fo, *.pdf або D:
+Конфіденційність
+Умови використання
+Правова інформація
+Усі права захищено.
 ## el|Ελληνικά
 Λειτουργίες
 Στιλ
@@ -484,6 +516,10 @@ FTP και SFTP
 Γλώσσα
 Τα Windows είναι σήμα της Microsoft. Τα Mac και macOS είναι σήματα της Apple. Το TurboFold δεν συνδέεται με καμία από τις δύο.
 Δοκίμασε: fo, *.pdf ή D:
+Απόρρητο
+Όροι χρήσης
+Νομικές πληροφορίες
+Με επιφύλαξη παντός δικαιώματος.
 ## tr|Türkçe
 Özellikler
 Stiller
@@ -538,3 +574,7 @@ Katkı isteğe bağlıdır ve hiçbir özelliğin kilidini açmaz.
 Dil
 Windows, Microsoft’un markasıdır. Mac ve macOS, Apple’ın markalarıdır. TurboFold’un ikisiyle de bağlantısı yoktur.
 Dene: fo, *.pdf veya D:
+Gizlilik
+Kullanım koşulları
+Yasal bilgiler
+Tüm hakları saklıdır.
