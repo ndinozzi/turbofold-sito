@@ -1,0 +1,540 @@
+## cs|Čeština
+Funkce
+Styly
+Podpořit
+Stáhnout
+Pozvěte mě na kávu
+Váš Mac s diskem C:
+TurboFold je správce souborů pro ty, komu chybí Průzkumník z Windows: písmena jednotek, cesty C:\, dva panely a klávesnice na všechno. Je zdarma a zdarma zůstane.
+Zdarma · macOS 27 · Mac s čipem Apple
+Tato ukázka funguje: otevírejte složky, vyberte soubor, stiskněte Copia (kopírovat).
+Každý soubor má adresu. Tady si ji přečtete.
+Na Macu zůstává cesta skrytá. TurboFold ji ukáže a zapíše tak, jak ji znáte: spouštěcí disk je C:, další jsou D:, E: a tak dále. Vlastní písmeno může mít i složka, kterou používáte denně, nebo síťový disk.
+Na Macu
+V TurboFoldu
+Dva panely, žádná ztracená okna.
+Zdroj a cíl leží vedle sebe, každý s vlastními panely karet a stromem složek. F5 kopíruje, F6 přesouvá a jedna zkratka panely prohodí.
+Kopírovat
+Přesunout
+Pište. Už jste tam.
+Žádné vyhledávací pole nehledejte: TurboFold pozná od prvního znaku, co chcete.
+Písmena vedou k souborům, které tak začínají
+* a ? filtrují podle vzoru jako v DOSu
+Písmeno s dvojtečkou otevře daný disk
+Zpětné lomítko hledá v místech postranního panelu
+A pak opravdové nástroje.
+Porovnání a synchronizace
+Podívejte se na rozdíly mezi složkami, zkopírujte jen to, co chybí, nebo vytvořte přesné zrcadlo.
+Hromadné přejmenování
+Kombinujte pravidla, prohlédněte si nové názvy předem a vraťte celou skupinu zpět.
+Analýza místa
+Zjistěte, co zaplňuje disk, a po potvrzení to přesuňte do koše.
+FTP a SFTP
+Otevřete server v panelu, hned vedle složek v Macu.
+Asi 200 sloupců
+Rozměry fotek, údaje z fotoaparátu, kodeky, značky: vyberte, co chcete vidět, řadit a seskupovat.
+Sedm stylů, jedno kliknutí.
+Od střídmého Grafite po neonový Synthwave. Vyberte si a sledujte, jak se okno změní.
+Vaše soubory na prvním místě.
+Pokud soubor už existuje, TurboFold se zeptá. Nahrazený soubor jde do koše.
+Každá kopie jde přes dočasný soubor: když se přeruší, ten správný zůstane na místě.
+Hesla zůstávají v Klíčence macOS.
+Podepsáno a ověřeno společností Apple.
+Tři kroky a je to.
+Stáhněte obraz disku
+Přetáhněte TurboFold do Aplikací
+Otevřete ho a vyberte disk
+Vyžaduje macOS 27 a Mac s čipem Apple. Aktualizace přicházejí přímo v aplikaci.
+Rozhraní aplikace je zatím v italštině.
+TurboFold je zdarma.
+Pokud je pro vás užitečný, můžete vývoj podpořit dobrovolným příspěvkem.
+Příspěvek je nepovinný a neodemyká žádné funkce.
+Jazyk
+Windows je ochranná známka společnosti Microsoft. Mac a macOS jsou ochranné známky společnosti Apple. TurboFold není spojen s žádnou z nich.
+Zkuste: fo, *.pdf nebo D:
+## sk|Slovenčina
+Funkcie
+Štýly
+Podporiť
+Stiahnuť
+Pozvite ma na kávu
+Váš Mac s diskom C:
+TurboFold je správca súborov pre tých, ktorým chýba Prieskumník z Windows: písmená jednotiek, cesty C:\, dva panely a klávesnica na všetko. Je zadarmo a zadarmo zostane.
+Zadarmo · macOS 27 · Mac s čipom Apple
+Táto ukážka funguje: otvárajte priečinky, vyberte súbor, stlačte Copia (kopírovať).
+Každý súbor má adresu. Tu si ju prečítate.
+Na Macu zostáva cesta skrytá. TurboFold ju ukáže a zapíše tak, ako ju poznáte: štartovací disk je C:, ďalšie sú D:, E: a tak ďalej. Vlastné písmeno môže mať aj priečinok, ktorý používate denne, alebo sieťový disk.
+Na Macu
+V TurboFolde
+Dva panely, žiadne stratené okná.
+Zdroj a cieľ sú vedľa seba, každý s vlastnými kartami a stromom priečinkov. F5 kopíruje, F6 presúva a jedna skratka panely vymení.
+Kopírovať
+Presunúť
+Píšte. Už ste tam.
+Nemusíte hľadať vyhľadávacie pole: TurboFold od prvého znaku vie, čo chcete.
+Písmená vedú k súborom, ktoré sa tak začínajú
+* a ? filtrujú podľa vzoru ako v DOSe
+Písmeno s dvojbodkou otvorí daný disk
+Spätná lomka hľadá v miestach bočného panela
+A potom seriózne nástroje.
+Porovnanie a synchronizácia
+Pozrite si rozdiely medzi priečinkami, skopírujte len to, čo chýba, alebo vytvorte presné zrkadlo.
+Hromadné premenovanie
+Kombinujte pravidlá, pozrite si nové názvy vopred a vráťte celú skupinu späť.
+Analýza miesta
+Zistite, čo zapĺňa disk, a po potvrdení to presuňte do koša.
+FTP a SFTP
+Otvorte server v paneli, hneď vedľa priečinkov v Macu.
+Asi 200 stĺpcov
+Rozmery fotiek, údaje z fotoaparátu, kodeky, značky: vyberte, čo chcete vidieť, triediť a zoskupovať.
+Sedem štýlov, jedno kliknutie.
+Od striedmeho Grafite po neónový Synthwave. Vyberte si a sledujte, ako sa okno zmení.
+Vaše súbory sú na prvom mieste.
+Ak súbor už existuje, TurboFold sa opýta. Nahradený súbor ide do koša.
+Každá kópia ide cez dočasný súbor: ak sa preruší, ten správny zostane na mieste.
+Heslá zostávajú v Kľúčenke macOS.
+Podpísané a overené spoločnosťou Apple.
+Tri kroky a hotovo.
+Stiahnite obraz disku
+Potiahnite TurboFold do Aplikácií
+Otvorte ho a vyberte disk
+Vyžaduje macOS 27 a Mac s čipom Apple. Aktualizácie prichádzajú priamo v aplikácii.
+Rozhranie aplikácie je zatiaľ v taliančine.
+TurboFold je zadarmo.
+Ak je pre vás užitočný, môžete vývoj podporiť dobrovoľným príspevkom.
+Príspevok je nepovinný a neodomyká žiadne funkcie.
+Jazyk
+Windows je ochranná známka spoločnosti Microsoft. Mac a macOS sú ochranné známky spoločnosti Apple. TurboFold nie je spojený so žiadnou z nich.
+Skúste: fo, *.pdf alebo D:
+## hu|Magyar
+Funkciók
+Stílusok
+Támogatás
+Letöltés
+Hívj meg egy kávéra
+A Maced, C: meghajtóval
+A TurboFold azoknak készült fájlkezelő, akiknek hiányzik a Windows Fájlkezelője: meghajtóbetűk, C:\ útvonalak, két panel, és minden megy billentyűzetről. Ingyenes, és az is marad.
+Ingyenes · macOS 27 · Apple chipes Mac
+Ez a demó működik: nyiss meg mappákat, jelölj ki egy fájlt, nyomd meg a Copia (másolás) gombot.
+Minden fájlnak van címe. Itt el is olvashatod.
+A Macen az útvonal rejtve marad. A TurboFold megmutatja, és úgy írja, ahogy már ismered: az indítólemez a C:, a többi D:, E: és így tovább. Egy naponta használt mappa vagy hálózati meghajtó is kaphat saját betűt.
+A Macen
+A TurboFoldban
+Két panel, nincs több szétszórt ablak.
+A forrás és a cél egymás mellett van, saját lapokkal és mappafával. Az F5 másol, az F6 áthelyez, egy gyorsbillentyű pedig felcseréli a paneleket.
+Másolás
+Áthelyezés
+Gépelj. Már ott is vagy.
+Nem kell keresőmezőt keresned: a TurboFold az első karaktertől tudja, mit szeretnél.
+A betűk az így kezdődő fájlokhoz visznek
+A * és a ? minta szerint szűr, mint a DOS-ban
+Egy betű és kettőspont megnyitja a meghajtót
+A fordított perjel az oldalsáv helyei között keres
+Aztán jönnek a komoly eszközök.
+Összehasonlítás és szinkronizálás
+Nézd meg két mappa eltéréseit, majd másold csak a hiányzót, vagy készíts pontos tükröt.
+Csoportos átnevezés
+Kombinálj szabályokat, nézd meg előre az új neveket, és vond vissza az egész csoportot.
+Tárhelyelemzés
+Derítsd ki, mi tölti meg a lemezt, és megerősítés után tedd a Kukába.
+FTP és SFTP
+Nyiss meg egy szervert az egyik panelen, a Mac mappái mellett.
+Körülbelül 200 oszlop
+Képméret, fényképezési adatok, kodekek, címkék: válaszd ki, mit látsz, rendezel és csoportosítasz.
+Hét stílus, egy kattintás.
+A visszafogott Grafite-tól a neon Synthwave-ig. Válassz egyet, és nézd, hogyan változik az ablak.
+Első a fájljaid biztonsága.
+Ha egy fájl már létezik, a TurboFold megkérdez. A lecserélt fájl a Kukába kerül.
+Minden másolat előbb ideiglenes fájlba kerül: ha megszakad, a jó fájl a helyén marad.
+A jelszavak a macOS Kulcskarikában maradnak.
+Aláírt és az Apple által hitelesített app.
+Három lépés, és kész.
+Töltsd le a lemezképet
+Húzd a TurboFoldot az Alkalmazások mappába
+Nyisd meg, és válassz meghajtót
+macOS 27 és Apple chipes Mac szükséges. A frissítések az appban érkeznek.
+Az app felülete egyelőre olasz nyelvű.
+A TurboFold ingyenes.
+Ha hasznosnak találod, önkéntes hozzájárulással támogathatod a fejlesztést.
+A hozzájárulás nem kötelező, és nem old fel funkciókat.
+Nyelv
+A Windows a Microsoft védjegye. A Mac és a macOS az Apple védjegye. A TurboFold egyikükkel sem áll kapcsolatban.
+Próbáld: fo, *.pdf vagy D:
+## hr|Hrvatski
+Značajke
+Stilovi
+Podrži
+Preuzmi
+Počasti me kavom
+Tvoj Mac, s diskom C:
+TurboFold je upravitelj datoteka za sve kojima nedostaje Windows File Explorer: slova pogona, putanje C:\, dva okna i tipkovnica za sve. Besplatan je i takav će ostati.
+Besplatno · macOS 27 · Mac s Apple čipom
+Ovaj demo radi: otvaraj mape, odaberi datoteku, pritisni Copia (kopiraj).
+Svaka datoteka ima adresu. Ovdje je možeš pročitati.
+Na Macu putanja ostaje skrivena. TurboFold je prikazuje i piše onako kako je već poznaješ: početni disk je C:, ostali postaju D:, E: i tako dalje. I mapa koju koristiš svaki dan ili mrežni disk može imati svoje slovo.
+Na Macu
+U TurboFoldu
+Dva okna, bez razbacanih prozora.
+Izvor i odredište stoje jedno do drugog, svako sa svojim karticama i stablom mapa. F5 kopira, F6 premješta, a jedan prečac zamjenjuje okna.
+Kopiraj
+Premjesti
+Piši. Već si ondje.
+Ne moraš tražiti polje za pretraživanje: TurboFold od prvog znaka zna što želiš.
+Slova vode do datoteka koje tako počinju
+* i ? filtriraju po uzorku, kao u DOS-u
+Slovo i dvotočka otvaraju taj disk
+Obrnuta kosa crta traži mjesta u bočnoj traci
+A zatim, ozbiljni alati.
+Usporedi i sinkroniziraj
+Pogledaj razlike između dviju mapa pa kopiraj samo ono što nedostaje ili stvori točno zrcalo.
+Grupno preimenovanje
+Kombiniraj pravila, pogledaj svaki novi naziv prije primjene i poništi cijelu grupu.
+Analiza prostora
+Saznaj što puni disk i nakon potvrde premjesti to u smeće.
+FTP i SFTP
+Otvori poslužitelj u oknu, odmah uz mape na Macu.
+Oko 200 stupaca
+Dimenzije fotografija, podaci kamere, kodeci, oznake: biraj što vidiš, razvrstavaš i grupiraš.
+Sedam stilova, jedan klik.
+Od suzdržanog Grafite do neonskog Synthwavea. Odaberi jedan i gledaj kako se prozor mijenja.
+Tvoje datoteke su na prvom mjestu.
+Ako datoteka već postoji, TurboFold te pita. Zamijenjena odlazi u smeće.
+Svaka kopija prolazi kroz privremenu datoteku: ako se prekine, dobra ostaje na mjestu.
+Lozinke ostaju u macOS Keychainu.
+Potpisana i ovjerena od Applea.
+Tri koraka i gotovo.
+Preuzmi sliku diska
+Povuci TurboFold u Aplikacije
+Otvori ga i odaberi disk
+Potreban je macOS 27 i Mac s Apple čipom. Ažuriranja stižu u aplikaciji.
+Sučelje aplikacije zasad je na talijanskom.
+TurboFold je besplatan.
+Ako ti je koristan, razvoj možeš podržati dobrovoljnim prilogom.
+Prilog nije obavezan i ne otključava značajke.
+Jezik
+Windows je žig tvrtke Microsoft. Mac i macOS žigovi su tvrtke Apple. TurboFold nije povezan ni s jednom od njih.
+Isprobaj: fo, *.pdf ili D:
+## sr|Српски
+Могућности
+Стилови
+Подржи
+Преузми
+Почасти ме кафом
+Твој Mac, са диском C:
+TurboFold је менаџер датотека за све којима недостаје Windows File Explorer: слова дискова, путање C:\, два окна и тастатура за све. Бесплатан је и такав ће остати.
+Бесплатно · macOS 27 · Mac са Apple чипом
+Овај демо ради: отварај фасцикле, изабери датотеку, притисни Copia (копирај).
+Свака датотека има адресу. Овде можеш да је прочиташ.
+На Mac-у путања остаје скривена. TurboFold је приказује и пише онако како је већ знаш: почетни диск је C:, остали постају D:, E: и тако даље. И фасцикла коју користиш сваког дана или мрежни диск може имати своје слово.
+На Mac-у
+У TurboFold-у
+Два окна, без разбацаних прозора.
+Извор и одредиште стоје једно поред другог, свако са својим картицама и стаблом фасцикли. F5 копира, F6 премешта, а једна пречица замењује окна.
+Копирај
+Премести
+Куцај. Већ си тамо.
+Не мораш да тражиш поље за претрагу: TurboFold од првог знака зна шта желиш.
+Слова воде до датотека које тако почињу
+* и ? филтрирају по обрасцу, као у DOS-у
+Слово и двотачка отварају тај диск
+Обрнута коса црта тражи места у бочној траци
+А затим, озбиљни алати.
+Упореди и синхронизуј
+Погледај разлике између две фасцикле, па копирај само оно што недостаје или направи тачно огледало.
+Групно преименовање
+Комбинуј правила, погледај свако ново име пре примене и опозови целу групу.
+Анализа простора
+Сазнај шта пуни диск и после потврде премести то у отпад.
+FTP и SFTP
+Отвори сервер у окну, одмах поред фасцикли на Mac-у.
+Око 200 колона
+Димензије фотографија, подаци камере, кодеци, ознаке: бирај шта видиш, сортираш и групишеш.
+Седам стилова, један клик.
+Од сведеног Grafite до неонског Synthwave. Изабери један и гледај како се прозор мења.
+Твоје датотеке су на првом месту.
+Ако датотека већ постоји, TurboFold те пита. Замењена одлази у отпад.
+Свака копија пролази кроз привремену датотеку: ако се прекине, добра остаје на месту.
+Лозинке остају у macOS Keychain-у.
+Потписана и оверена од стране Apple-а.
+Три корака и готово.
+Преузми слику диска
+Превуци TurboFold у Апликације
+Отвори га и изабери диск
+Потребан је macOS 27 и Mac са Apple чипом. Ажурирања стижу у апликацији.
+Интерфејс апликације је засад на италијанском.
+TurboFold је бесплатан.
+Ако ти је користан, развој можеш подржати добровољним прилогом.
+Прилог није обавезан и не откључава могућности.
+Језик
+Windows је жиг компаније Microsoft. Mac и macOS су жигови компаније Apple. TurboFold није повезан ни са једном од њих.
+Пробај: fo, *.pdf или D:
+## bg|Български
+Функции
+Стилове
+Подкрепи
+Изтегли
+Почерпи ме с кафе
+Твоят Mac с диск C:
+TurboFold е файлов мениджър за всички, на които им липсва File Explorer от Windows: букви на дисковете, пътища C:\, два панела и клавиатура за всичко. Безплатен е и ще остане такъв.
+Безплатно · macOS 27 · Mac с чип на Apple
+Демото работи: отваряй папки, избери файл, натисни Copia (копиране).
+Всеки файл има адрес. Тук можеш да го прочетеш.
+На Mac пътят остава скрит. TurboFold го показва и го изписва така, както вече го познаваш: стартовият диск е C:, другите стават D:, E: и така нататък. Папка, която ползваш всеки ден, или мрежов диск също може да има своя буква.
+На Mac
+В TurboFold
+Два панела, никакви разпилени прозорци.
+Източникът и целта стоят един до друг, всеки със свои раздели и дърво на папките. F5 копира, F6 мести, а една клавишна комбинация разменя панелите.
+Копирай
+Премести
+Пиши. Вече си там.
+Няма поле за търсене, което да търсиш: TurboFold разбира какво искаш от първия знак.
+Буквите водят до файловете, които започват така
+* и ? филтрират по шаблон, както в DOS
+Буква и двоеточие отварят този диск
+Обратната наклонена черта търси в местата от страничната лента
+А после, сериозните инструменти.
+Сравняване и синхронизиране
+Виж разликите между две папки, после копирай само липсващото или създай точно огледало.
+Групово преименуване
+Комбинирай правила, виж всяко ново име предварително и отмени цялата група.
+Анализ на мястото
+Разбери какво пълни диска и след потвърждение го премести в кошчето.
+FTP и SFTP
+Отвори сървър в панел, точно до папките на Mac.
+Около 200 колони
+Размери на снимки, данни от камерата, кодеци, етикети: избери какво да виждаш, сортираш и групираш.
+Седем стила, едно щракване.
+От сдържания Grafite до неоновия Synthwave. Избери един и виж как прозорецът се променя.
+Файловете ти са на първо място.
+Ако файлът вече съществува, TurboFold те пита. Замененият отива в кошчето.
+Всяко копие минава през временен файл: при прекъсване добрият остава на мястото си.
+Паролите остават в Keychain на macOS.
+Подписано и заверено от Apple.
+Три стъпки и готово.
+Изтегли дисковия образ
+Плъзни TurboFold в Applications
+Отвори го и избери диск
+Изисква macOS 27 и Mac с чип на Apple. Актуализациите идват в приложението.
+Засега интерфейсът на приложението е на италиански.
+TurboFold е безплатен.
+Ако ти е полезен, можеш да подкрепиш развитието му с доброволно дарение.
+Дарението е по желание и не отключва функции.
+Език
+Windows е марка на Microsoft. Mac и macOS са марки на Apple. TurboFold не е свързан с нито една от двете компании.
+Опитай: fo, *.pdf или D:
+## ru|Русский
+Возможности
+Стили
+Поддержать
+Скачать
+Угостить кофе
+Ваш Mac с диском C:
+TurboFold — файловый менеджер для тех, кому не хватает Проводника Windows: буквы дисков, пути C:\, две панели и клавиатура для всего. Он бесплатный и таким останется.
+Бесплатно · macOS 27 · Mac с чипом Apple
+Это рабочая демоверсия: открывайте папки, выберите файл, нажмите Copia (копировать).
+У каждого файла есть адрес. Здесь его видно.
+На Mac путь скрыт. TurboFold показывает его и пишет так, как вы привыкли: загрузочный диск — C:, остальные — D:, E: и так далее. Своя буква может быть и у папки, которой вы пользуетесь каждый день, и у сетевого диска.
+На Mac
+В TurboFold
+Две панели вместо россыпи окон.
+Источник и назначение рядом, у каждого свои вкладки и дерево папок. F5 копирует, F6 перемещает, а одно сочетание клавиш меняет панели местами.
+Копировать
+Переместить
+Начните печатать. Вы уже там.
+Не нужно искать поле поиска: TurboFold понимает вас с первого символа.
+Буквы ведут к файлам, которые так начинаются
+* и ? фильтруют по шаблону, как в DOS
+Буква с двоеточием открывает этот диск
+Обратная косая черта ищет по местам боковой панели
+А дальше — серьёзные инструменты.
+Сравнение и синхронизация
+Посмотрите, чем отличаются две папки, и скопируйте только недостающее или создайте точное зеркало.
+Групповое переименование
+Сочетайте правила, проверяйте новые имена заранее и отменяйте всю группу сразу.
+Анализ места
+Узнайте, что занимает диск, и после подтверждения отправьте это в Корзину.
+FTP и SFTP
+Откройте сервер в панели, рядом с папками Mac.
+Около 200 столбцов
+Размеры фото, данные съёмки, кодеки, теги: выбирайте, что показывать, сортировать и группировать.
+Семь стилей, один клик.
+От строгого Grafite до неонового Synthwave. Выберите стиль и посмотрите, как меняется окно.
+Ваши файлы на первом месте.
+Если файл уже есть, TurboFold спросит. Заменённый отправится в Корзину.
+Каждая копия сначала пишется во временный файл: при сбое исправный останется на месте.
+Пароли хранятся в Связке ключей macOS.
+Подписано и заверено Apple.
+Три шага — и готово.
+Скачайте образ диска
+Перетащите TurboFold в «Программы»
+Откройте и выберите диск
+Нужны macOS 27 и Mac с чипом Apple. Обновления приходят в самом приложении.
+Пока интерфейс приложения на итальянском.
+TurboFold бесплатный.
+Если он вам полезен, вы можете поддержать разработку добровольным взносом.
+Взнос необязателен и не открывает дополнительных функций.
+Язык
+Windows — товарный знак Microsoft. Mac и macOS — товарные знаки Apple. TurboFold не связан ни с одной из этих компаний.
+Попробуйте: fo, *.pdf или D:
+## uk|Українська
+Можливості
+Стилі
+Підтримати
+Завантажити
+Пригостити кавою
+Ваш Mac із диском C:
+TurboFold — файловий менеджер для тих, кому бракує Провідника Windows: літери дисків, шляхи C:\, дві панелі та клавіатура для всього. Він безкоштовний і таким залишиться.
+Безкоштовно · macOS 27 · Mac із чипом Apple
+Це робоча демоверсія: відкривайте папки, виберіть файл, натисніть Copia (копіювати).
+Кожен файл має адресу. Тут її видно.
+На Mac шлях прихований. TurboFold показує його й пише так, як ви звикли: завантажувальний диск — C:, інші — D:, E: і так далі. Власну літеру може мати й папка, якою ви користуєтеся щодня, і мережевий диск.
+На Mac
+У TurboFold
+Дві панелі замість розкиданих вікон.
+Джерело й призначення поруч, кожне зі своїми вкладками та деревом папок. F5 копіює, F6 переміщує, а одне сполучення клавіш міняє панелі місцями.
+Копіювати
+Перемістити
+Друкуйте. Ви вже там.
+Не треба шукати поле пошуку: TurboFold розуміє вас із першого символу.
+Літери ведуть до файлів, що так починаються
+* і ? фільтрують за шаблоном, як у DOS
+Літера з двокрапкою відкриває цей диск
+Зворотна скісна риска шукає в місцях бічної панелі
+А далі — серйозні інструменти.
+Порівняння та синхронізація
+Перегляньте відмінності між двома папками й скопіюйте лише те, чого бракує, або створіть точне дзеркало.
+Групове перейменування
+Поєднуйте правила, перевіряйте нові назви заздалегідь і скасовуйте всю групу.
+Аналіз місця
+Дізнайтеся, що займає диск, і після підтвердження перемістіть це в Смітник.
+FTP і SFTP
+Відкрийте сервер у панелі, поруч із папками Mac.
+Близько 200 стовпців
+Розміри фото, дані зйомки, кодеки, теги: обирайте, що показувати, сортувати й групувати.
+Сім стилів, один клік.
+Від стриманого Grafite до неонового Synthwave. Оберіть стиль і подивіться, як змінюється вікно.
+Ваші файли на першому місці.
+Якщо файл уже існує, TurboFold запитає. Замінений потрапить у Смітник.
+Кожна копія спершу пишеться в тимчасовий файл: у разі збою справний залишиться на місці.
+Паролі зберігаються у В’язці macOS.
+Підписано й засвідчено Apple.
+Три кроки — і готово.
+Завантажте образ диска
+Перетягніть TurboFold у «Програми»
+Відкрийте й виберіть диск
+Потрібні macOS 27 і Mac із чипом Apple. Оновлення надходять у самій програмі.
+Поки що інтерфейс програми італійською.
+TurboFold безкоштовний.
+Якщо він вам корисний, ви можете підтримати розробку добровільним внеском.
+Внесок необов’язковий і не відкриває додаткових функцій.
+Мова
+Windows — торговельна марка Microsoft. Mac і macOS — торговельні марки Apple. TurboFold не пов’язаний із жодною з цих компаній.
+Спробуйте: fo, *.pdf або D:
+## el|Ελληνικά
+Λειτουργίες
+Στιλ
+Υποστήριξη
+Λήψη
+Κέρασέ με έναν καφέ
+Το Mac σου, με δίσκο C:
+Το TurboFold είναι ο διαχειριστής αρχείων για όσους τους λείπει η Εξερεύνηση αρχείων των Windows: γράμματα δίσκων, διαδρομές C:\, δύο πλαίσια και το πληκτρολόγιο για όλα. Είναι δωρεάν και θα παραμείνει.
+Δωρεάν · macOS 27 · Mac με τσιπ Apple
+Το demo λειτουργεί: άνοιξε φακέλους, επίλεξε ένα αρχείο, πάτα Copia (αντιγραφή).
+Κάθε αρχείο έχει διεύθυνση. Εδώ τη διαβάζεις.
+Στο Mac η διαδρομή μένει κρυφή. Το TurboFold τη δείχνει και τη γράφει όπως ήδη την ξέρεις: ο δίσκος εκκίνησης είναι C:, οι άλλοι γίνονται D:, E: και ούτω καθεξής. Και ένας φάκελος που χρησιμοποιείς κάθε μέρα ή ένας δίσκος δικτύου μπορεί να έχει το δικό του γράμμα.
+Στο Mac
+Στο TurboFold
+Δύο πλαίσια, κανένα σκόρπιο παράθυρο.
+Προέλευση και προορισμός βρίσκονται δίπλα δίπλα, με δικές τους καρτέλες και δέντρο φακέλων. Το F5 αντιγράφει, το F6 μετακινεί και μια συντόμευση εναλλάσσει τα πλαίσια.
+Αντιγραφή
+Μετακίνηση
+Πληκτρολόγησε. Έφτασες ήδη.
+Δεν χρειάζεται να ψάξεις πεδίο αναζήτησης: το TurboFold καταλαβαίνει τι θέλεις από τον πρώτο χαρακτήρα.
+Τα γράμματα σε πάνε στα αρχεία που αρχίζουν έτσι
+Τα * και ? φιλτράρουν με μοτίβο, όπως στο DOS
+Ένα γράμμα και άνω-κάτω τελεία ανοίγουν τον δίσκο
+Η ανάστροφη κάθετος ψάχνει στις θέσεις της πλαϊνής στήλης
+Και μετά, τα σοβαρά εργαλεία.
+Σύγκριση και συγχρονισμός
+Δες τις διαφορές δύο φακέλων και αντίγραψε μόνο ό,τι λείπει ή φτιάξε ακριβές είδωλο.
+Μαζική μετονομασία
+Συνδύασε κανόνες, δες κάθε νέο όνομα πριν το εφαρμόσεις και αναίρεσε όλη την ομάδα.
+Ανάλυση χώρου
+Βρες τι γεμίζει έναν δίσκο και, αφού επιβεβαιώσεις, στείλ’ το στον Κάδο.
+FTP και SFTP
+Άνοιξε έναν διακομιστή σε ένα πλαίσιο, δίπλα στους φακέλους του Mac.
+Περίπου 200 στήλες
+Διαστάσεις φωτογραφιών, στοιχεία λήψης, codec, ετικέτες: διάλεξε τι βλέπεις, ταξινομείς και ομαδοποιείς.
+Επτά στιλ, ένα κλικ.
+Από το λιτό Grafite ως το νέον του Synthwave. Διάλεξε ένα και δες το παράθυρο να αλλάζει.
+Πρώτα τα αρχεία σου.
+Αν ένα αρχείο υπάρχει ήδη, το TurboFold σε ρωτά. Αυτό που αντικαθιστάς πηγαίνει στον Κάδο.
+Κάθε αντίγραφο περνά από προσωρινό αρχείο: αν διακοπεί, το καλό μένει στη θέση του.
+Οι κωδικοί μένουν στην Κλειδοθήκη του macOS.
+Υπογεγραμμένη και επικυρωμένη από την Apple.
+Τρία βήματα και μπήκες.
+Κατέβασε την εικόνα δίσκου
+Σύρε το TurboFold στις Εφαρμογές
+Άνοιξέ το και διάλεξε δίσκο
+Απαιτεί macOS 27 και Mac με τσιπ Apple. Οι ενημερώσεις έρχονται μέσα από την εφαρμογή.
+Προς το παρόν, το περιβάλλον της εφαρμογής είναι στα ιταλικά.
+Το TurboFold είναι δωρεάν.
+Αν σου είναι χρήσιμο, μπορείς να στηρίξεις την ανάπτυξή του με μια ελεύθερη συνεισφορά.
+Η συνεισφορά είναι προαιρετική και δεν ξεκλειδώνει λειτουργίες.
+Γλώσσα
+Τα Windows είναι σήμα της Microsoft. Τα Mac και macOS είναι σήματα της Apple. Το TurboFold δεν συνδέεται με καμία από τις δύο.
+Δοκίμασε: fo, *.pdf ή D:
+## tr|Türkçe
+Özellikler
+Stiller
+Destekle
+İndir
+Bana bir kahve ısmarla
+Mac’in, C: sürücüsüyle
+TurboFold, Windows’un Dosya Gezgini’ni özleyenler için bir dosya yöneticisi: sürücü harfleri, C:\ yolları, iki bölme ve her şey için klavye. Ücretsiz ve öyle kalacak.
+Ücretsiz · macOS 27 · Apple çipli Mac
+Bu demo çalışıyor: klasörleri aç, bir dosya seç, Copia (kopyala) düğmesine bas.
+Her dosyanın bir adresi var. Burada okuyabilirsin.
+Mac’te yol gizli kalır. TurboFold onu gösterir ve bildiğin biçimde yazar: başlangıç diski C:, diğerleri D:, E: ve böyle devam eder. Her gün kullandığın bir klasörün ya da ağ sürücüsünün de kendi harfi olabilir.
+Mac’te
+TurboFold’da
+İki bölme, dağınık pencere yok.
+Kaynak ve hedef yan yana durur; her birinin kendi sekmeleri ve klasör ağacı vardır. F5 kopyalar, F6 taşır, bir kısayol da bölmeleri değiştirir.
+Kopyala
+Taşı
+Yaz. Çoktan oradasın.
+Arama kutusunu aramana gerek yok: TurboFold ne istediğini ilk karakterden anlar.
+Harfler, öyle başlayan dosyalara götürür
+* ve ? DOS’taki gibi kalıba göre süzer
+Bir harf ve iki nokta o sürücüyü açar
+Ters eğik çizgi kenar çubuğundaki yerlerde arar
+Ve sonra ciddi araçlar.
+Karşılaştır ve eşzamanla
+İki klasörün farklarını gör, sonra yalnızca eksikleri kopyala ya da birebir ayna oluştur.
+Toplu yeniden adlandırma
+Kuralları birleştir, her yeni adı uygulamadan önce gör ve tüm grubu geri al.
+Disk alanı analizi
+Diski neyin doldurduğunu bul ve onayladıktan sonra Çöp Sepeti’ne taşı.
+FTP ve SFTP
+Bir sunucuyu bölmede, Mac klasörlerinin yanında aç.
+Yaklaşık 200 sütun
+Fotoğraf boyutları, çekim bilgileri, kodekler, etiketler: neyi göreceğini, sıralayacağını ve gruplayacağını seç.
+Yedi stil, tek tık.
+Sade Grafite’den neon Synthwave’e. Birini seç ve pencerenin değişimini izle.
+Önce dosyaların.
+Bir dosya zaten varsa TurboFold sana sorar. Değiştirdiğin dosya Çöp Sepeti’ne gider.
+Her kopya önce geçici bir dosyaya yazılır: yarıda kesilirse sağlam olan yerinde kalır.
+Parolalar macOS Anahtar Zinciri’nde kalır.
+İmzalı ve Apple tarafından onaylı.
+Üç adım ve hazırsın.
+Disk görüntüsünü indir
+TurboFold’u Uygulamalar’a sürükle
+Aç ve bir sürücü seç
+macOS 27 ve Apple çipli bir Mac gerekir. Güncellemeler uygulamanın içinden gelir.
+Uygulamanın arayüzü şimdilik İtalyanca.
+TurboFold ücretsizdir.
+İşine yarıyorsa gelişimini gönüllü bir katkıyla destekleyebilirsin.
+Katkı isteğe bağlıdır ve hiçbir özelliğin kilidini açmaz.
+Dil
+Windows, Microsoft’un markasıdır. Mac ve macOS, Apple’ın markalarıdır. TurboFold’un ikisiyle de bağlantısı yoktur.
+Dene: fo, *.pdf veya D:
