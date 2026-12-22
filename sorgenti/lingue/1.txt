@@ -56,6 +56,8 @@ Privacy
 Condizioni d'uso
 Note legali
 Tutti i diritti riservati.
+Google Drive, Dropbox, Amazon S3
+Sfoglia, copia e sposta i tuoi file nel cloud da un pannello. TurboFold vi accede solo dopo il tuo consenso e solo per fare ciò che gli chiedi.
 ## en|English
 Features
 Styles
@@ -114,6 +116,8 @@ Privacy
 Terms of use
 Legal notice
 All rights reserved.
+Google Drive, Dropbox, Amazon S3
+Browse, copy and move your cloud files from a pane. TurboFold accesses them only with your consent, and only to do what you ask.
 ## es|Español
 Funciones
 Estilos
@@ -172,6 +176,8 @@ Privacidad
 Condiciones de uso
 Aviso legal
 Todos los derechos reservados.
+Google Drive, Dropbox, Amazon S3
+Explora, copia y mueve tus archivos en la nube desde un panel. TurboFold accede a ellos solo con tu consentimiento y solo para hacer lo que le pides.
 ## pt|Português
 Recursos
 Estilos
@@ -230,6 +236,8 @@ Privacidade
 Termos de uso
 Aviso legal
 Todos os direitos reservados.
+Google Drive, Dropbox, Amazon S3
+Navegue, copie e mova seus arquivos na nuvem em um painel. O TurboFold só os acessa com o seu consentimento e só para fazer o que você pede.
 ## fr|Français
 Fonctions
 Styles
@@ -288,6 +296,8 @@ Confidentialité
 Conditions d'utilisation
 Mentions légales
 Tous droits réservés.
+Google Drive, Dropbox, Amazon S3
+Parcourez, copiez et déplacez vos fichiers dans le cloud depuis un panneau. TurboFold n'y accède qu'avec votre accord, et seulement pour faire ce que vous demandez.
 ## de|Deutsch
 Funktionen
 Stile
@@ -346,6 +356,8 @@ Datenschutz
 Nutzungsbedingungen
 Rechtliche Hinweise
 Alle Rechte vorbehalten.
+Google Drive, Dropbox, Amazon S3
+Durchsuche, kopiere und bewege deine Cloud-Dateien in einem Bereich. TurboFold greift nur mit deiner Zustimmung darauf zu und nur, um das zu tun, was du verlangst.
 ## nl|Nederlands
 Functies
 Stijlen
@@ -404,6 +416,8 @@ Privacy
 Gebruiksvoorwaarden
 Juridische informatie
 Alle rechten voorbehouden.
+Google Drive, Dropbox, Amazon S3
+Blader door je cloudbestanden en kopieer of verplaats ze vanuit een paneel. TurboFold opent ze alleen met jouw toestemming en alleen om te doen wat je vraagt.
 ## ca|Català
 Funcions
 Estils
@@ -462,6 +476,8 @@ Privadesa
 Condicions d'ús
 Avís legal
 Tots els drets reservats.
+Google Drive, Dropbox, Amazon S3
+Explora, copia i mou els teus fitxers al núvol des d'un tauler. TurboFold només hi accedeix amb el teu consentiment i només per fer el que li demanes.
 ## ro|Română
 Funcții
 Stiluri
@@ -520,6 +536,8 @@ Confidențialitate
 Termeni de utilizare
 Informații legale
 Toate drepturile rezervate.
+Google Drive, Dropbox, Amazon S3
+Răsfoiești, copiezi și muți fișierele din cloud dintr-un panou. TurboFold le accesează doar cu acordul tău și doar pentru a face ce îi ceri.
 ## pl|Polski
 Funkcje
 Style
@@ -578,3 +596,5 @@ Prywatność
 Warunki korzystania
 Informacje prawne
 Wszelkie prawa zastrzeżone.
+Google Drive, Dropbox, Amazon S3
+Przeglądaj, kopiuj i przenoś pliki w chmurze z poziomu panelu. TurboFold uzyskuje do nich dostęp tylko za twoją zgodą i tylko po to, by zrobić to, o co prosisz.

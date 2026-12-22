@@ -9,7 +9,7 @@ const scrivi = (f, s) => { const p = path.join(OUT, f); fs.mkdirSync(path.dirnam
 fs.rmSync(OUT, { recursive: true, force: true });
 
 /* Lingue: ogni blocco «## codice|Nome» ha una riga per ogni chiave, nello stesso ordine */
-const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir'.split(' ');
+const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir t6 b6'.split(' ');
 const DESTRA = ['ar', 'he', 'fa', 'ur'];
 const LINGUE = fs.readdirSync(path.join(QUI, 'lingue')).sort().flatMap((f) => leggi('lingue/' + f).split(/^## /m).slice(1)).map((b) => {
   const [testa, ...righe] = b.trimEnd().split('\n'), [code, name] = testa.split('|'), rtl = DESTRA.includes(code);

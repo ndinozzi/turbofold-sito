@@ -56,6 +56,8 @@ Windows علامة تجارية لشركة Microsoft. وMac وmacOS علامتا
 شروط الاستخدام
 إشعار قانوني
 جميع الحقوق محفوظة.
+Google Drive, Dropbox, Amazon S3
+تصفّح ملفاتك السحابية وانسخها وانقلها من إحدى اللوحتين. لا يصل إليها TurboFold إلا بموافقتك، ولتنفيذ ما تطلبه فقط.
 ## he|עברית
 תכונות
 סגנונות
@@ -114,6 +116,8 @@ Windows הוא סימן מסחרי של Microsoft. ‏Mac ו-macOS הם סימנ
 תנאי שימוש
 מידע משפטי
 כל הזכויות שמורות.
+Google Drive, Dropbox, Amazon S3
+עיינו בקבצים שלכם בענן, העתיקו והעבירו אותם מתוך חלונית. TurboFold ניגש אליהם רק בהסכמתכם, ורק כדי לעשות מה שביקשתם.
 ## fa|فارسی
 امکانات
 سبک‌ها
@@ -172,6 +176,8 @@ Windows نشان تجاری Microsoft است. Mac و macOS نشان‌های ت�
 شرایط استفاده
 اطلاعات حقوقی
 تمامی حقوق محفوظ است.
+Google Drive, Dropbox, Amazon S3
+فایل‌های ابری خود را از یک پنل مرور، کپی و جابه‌جا کنید. TurboFold فقط با رضایت شما و فقط برای انجام خواستهٔ شما به آن‌ها دسترسی دارد.
 ## ur|اردو
 خصوصیات
 انداز
@@ -230,6 +236,8 @@ Windows، Microsoft کا ٹریڈ مارک ہے۔ Mac اور macOS، Apple کے 
 استعمال کی شرائط
 قانونی معلومات
 جملہ حقوق محفوظ ہیں۔
+Google Drive, Dropbox, Amazon S3
+کلاؤڈ میں موجود اپنی فائلیں ایک پینل سے دیکھیں، کاپی کریں اور منتقل کریں۔ TurboFold صرف آپ کی اجازت سے اور صرف وہی کرنے کے لیے ان تک رسائی لیتا ہے جو آپ کہیں۔
 ## hi|हिन्दी
 सुविधाएँ
 स्टाइल
@@ -288,6 +296,8 @@ Windows, Microsoft का ट्रेडमार्क है। Mac और ma
 उपयोग की शर्तें
 कानूनी जानकारी
 सर्वाधिकार सुरक्षित।
+Google Drive, Dropbox, Amazon S3
+क्लाउड की अपनी फ़ाइलें एक पैनल से देखें, कॉपी करें और ले जाएँ। TurboFold उन्हें केवल आपकी सहमति से और केवल आपका कहा काम करने के लिए ऐक्सेस करता है।
 ## bn|বাংলা
 ফিচার
 স্টাইল
@@ -346,6 +356,8 @@ Windows, Microsoft-এর ট্রেডমার্ক। Mac ও macOS, Apple
 ব্যবহারের শর্তাবলি
 আইনি তথ্য
 সর্বস্বত্ব সংরক্ষিত।
+Google Drive, Dropbox, Amazon S3
+একটি প্যানেল থেকেই ক্লাউডের ফাইল দেখুন, কপি করুন ও সরান। TurboFold কেবল আপনার সম্মতিতে এবং কেবল আপনার বলা কাজটি করতেই সেগুলো অ্যাক্সেস করে।
 ## id|Bahasa Indonesia
 Fitur
 Gaya
@@ -404,6 +416,8 @@ Privasi
 Ketentuan penggunaan
 Informasi hukum
 Hak cipta dilindungi undang-undang.
+Google Drive, Dropbox, Amazon S3
+Jelajahi, salin, dan pindahkan file cloud Anda dari sebuah panel. TurboFold mengaksesnya hanya dengan persetujuan Anda dan hanya untuk melakukan yang Anda minta.
 ## ms|Bahasa Melayu
 Ciri
 Gaya
@@ -462,6 +476,8 @@ Privasi
 Terma penggunaan
 Maklumat undang-undang
 Hak cipta terpelihara.
+Google Drive, Dropbox, Amazon S3
+Semak imbas, salin dan alihkan fail awan anda dari satu panel. TurboFold mengaksesnya hanya dengan persetujuan anda dan hanya untuk melakukan apa yang anda minta.
 ## fil|Filipino
 Mga feature
 Mga estilo
@@ -520,6 +536,8 @@ Privacy
 Mga tuntunin ng paggamit
 Legal na impormasyon
 Nakalaan ang lahat ng karapatan.
+Google Drive, Dropbox, Amazon S3
+I-browse, kopyahin at ilipat ang mga file mo sa cloud mula sa isang pane. Ina-access lang ng TurboFold ang mga ito kapag pumayag ka, at para lang gawin ang hiling mo.
 ## vi|Tiếng Việt
 Tính năng
 Phong cách
@@ -578,3 +596,5 @@ Quyền riêng tư
 Điều khoản sử dụng
 Thông tin pháp lý
 Bảo lưu mọi quyền.
+Google Drive, Dropbox, Amazon S3
+Duyệt, sao chép và di chuyển tệp trên đám mây ngay trong một khung. TurboFold chỉ truy cập khi bạn đồng ý và chỉ để làm điều bạn yêu cầu.
