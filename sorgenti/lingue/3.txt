@@ -34,7 +34,7 @@ FTP وSFTP
 نحو 200 عمود
 أبعاد الصور وبيانات الكاميرا وبرامج الترميز والعلامات: اختر ما تعرضه وترتبه وتجمّعه.
 سبعة أنماط بنقرة واحدة.
-من Grafite الهادئ إلى نيون Synthwave. اختر نمطًا وشاهد النافذة تتغير.
+من Graphite الهادئ إلى نيون Synthwave. اختر نمطًا وشاهد النافذة تتغير.
 ملفاتك أولاً.
 إذا كان الملف موجودًا، يسألك TurboFold. والملف الذي تستبدله ينتقل إلى سلة المهملات.
 كل نسخة تمر بملف مؤقت: إذا انقطعت، يبقى الملف السليم في مكانه.
@@ -94,7 +94,7 @@ FTP ו-SFTP
 כ-200 עמודות
 ממדי תמונות, נתוני צילום, מקודדים, תגים: בחרו מה להציג, למיין ולקבץ.
 שבעה סגנונות, לחיצה אחת.
-מ-Grafite המאופק ועד הניאון של Synthwave. בחרו אחד וראו את החלון משתנה.
+מ-Graphite המאופק ועד הניאון של Synthwave. בחרו אחד וראו את החלון משתנה.
 הקבצים שלכם קודמים לכול.
 אם קובץ כבר קיים, TurboFold שואל. הקובץ שהחלפתם עובר לפח.
 כל העתקה עוברת דרך קובץ זמני: אם היא נקטעת, הקובץ התקין נשאר במקומו.
@@ -154,7 +154,7 @@ FTP و SFTP
 حدود ۲۰۰ ستون
 ابعاد عکس، داده‌های دوربین، کدک‌ها، برچسب‌ها: انتخاب کنید چه را ببینید، مرتب و گروه‌بندی کنید.
 هفت سبک، یک کلیک.
-از Grafite آرام تا نئون Synthwave. یکی را انتخاب کنید و تغییر پنجره را ببینید.
+از Graphite آرام تا نئون Synthwave. یکی را انتخاب کنید و تغییر پنجره را ببینید.
 اول، فایل‌های شما.
 اگر فایلی از قبل باشد، TurboFold می‌پرسد. فایلی که جایگزین می‌کنید به سطل زباله می‌رود.
 هر کپی از یک فایل موقت می‌گذرد: اگر قطع شود، فایل سالم سر جایش می‌ماند.
@@ -214,7 +214,7 @@ FTP اور SFTP
 تقریباً 200 کالم
 تصویر کی پیمائش، کیمرے کا ڈیٹا، کوڈیک، ٹیگ: چنیں کہ کیا دیکھنا، ترتیب دینا اور گروپ کرنا ہے۔
 سات انداز، ایک کلک۔
-سادہ Grafite سے نیون Synthwave تک۔ ایک چنیں اور ونڈو کو بدلتے دیکھیں۔
+سادہ Graphite سے نیون Synthwave تک۔ ایک چنیں اور ونڈو کو بدلتے دیکھیں۔
 آپ کی فائلیں سب سے پہلے۔
 اگر فائل پہلے سے موجود ہو تو TurboFold پوچھتا ہے۔ بدلی گئی فائل ٹریش میں جاتی ہے۔
 ہر کاپی عارضی فائل سے گزرتی ہے: رک جائے تو درست فائل اپنی جگہ رہتی ہے۔
@@ -274,7 +274,7 @@ FTP और SFTP
 लगभग 200 कॉलम
 फ़ोटो के आयाम, कैमरा डेटा, कोडेक, टैग: चुनें कि क्या देखना, क्रम में रखना और समूहित करना है।
 सात स्टाइल, एक क्लिक।
-सादे Grafite से नियॉन Synthwave तक। एक चुनें और विंडो को बदलते देखें।
+सादे Graphite से नियॉन Synthwave तक। एक चुनें और विंडो को बदलते देखें।
 आपकी फ़ाइलें सबसे पहले।
 फ़ाइल पहले से हो तो TurboFold पूछता है। बदली गई फ़ाइल ट्रैश में जाती है।
 हर कॉपी एक अस्थायी फ़ाइल से गुज़रती है: रुक जाए तो सही फ़ाइल अपनी जगह रहती है।
@@ -334,7 +334,7 @@ FTP ও SFTP
 প্রায় ২০০ কলাম
 ছবির মাপ, ক্যামেরার তথ্য, কোডেক, ট্যাগ: কী দেখবেন, সাজাবেন ও গ্রুপ করবেন বেছে নিন।
 সাতটি স্টাইল, এক ক্লিক।
-সংযত Grafite থেকে নিয়ন Synthwave। একটি বাছুন আর উইন্ডো বদলাতে দেখুন।
+সংযত Graphite থেকে নিয়ন Synthwave। একটি বাছুন আর উইন্ডো বদলাতে দেখুন।
 সবার আগে আপনার ফাইল।
 ফাইল আগে থেকেই থাকলে TurboFold জিজ্ঞাসা করে। বদলে দেওয়া ফাইল ট্র্যাশে যায়।
 প্রতিটি কপি একটি অস্থায়ী ফাইল হয়ে যায়: থেমে গেলে ভালো ফাইলটি জায়গায় থাকে।
@@ -394,7 +394,7 @@ Buka server di panel, tepat di samping folder Mac Anda.
 Sekitar 200 kolom
 Dimensi foto, data kamera, codec, tag: pilih apa yang dilihat, diurutkan, dan dikelompokkan.
 Tujuh gaya, satu klik.
-Dari Grafite yang tenang hingga neon Synthwave. Pilih satu dan lihat jendelanya berubah.
+Dari Graphite yang tenang hingga neon Synthwave. Pilih satu dan lihat jendelanya berubah.
 File Anda yang utama.
 Jika file sudah ada, TurboFold bertanya. File yang diganti masuk ke Tong Sampah.
 Setiap salinan melewati file sementara: jika terputus, file yang baik tetap di tempatnya.
@@ -454,7 +454,7 @@ Buka pelayan dalam panel, di sebelah folder Mac anda.
 Kira-kira 200 lajur
 Dimensi foto, data kamera, codec, tag: pilih apa yang dilihat, diisih dan dikumpulkan.
 Tujuh gaya, satu klik.
-Daripada Grafite yang tenang hingga neon Synthwave. Pilih satu dan lihat tetingkap berubah.
+Daripada Graphite yang tenang hingga neon Synthwave. Pilih satu dan lihat tetingkap berubah.
 Fail anda diutamakan.
 Jika fail sudah wujud, TurboFold bertanya. Fail yang diganti pergi ke Tong Sampah.
 Setiap salinan melalui fail sementara: jika terganggu, fail yang baik kekal di tempatnya.
@@ -514,7 +514,7 @@ Magbukas ng server sa isang pane, katabi ng mga folder ng Mac mo.
 Mga 200 column
 Sukat ng larawan, datos ng kamera, codec, tag: piliin ang gusto mong makita, ayusin at i-grupo.
 Pitong estilo, isang click.
-Mula sa simpleng Grafite hanggang sa neon na Synthwave. Pumili ng isa at panoorin ang pagbabago ng window.
+Mula sa simpleng Graphite hanggang sa neon na Synthwave. Pumili ng isa at panoorin ang pagbabago ng window.
 Una ang mga file mo.
 Kung mayroon nang ganoong file, magtatanong ang TurboFold. Mapupunta sa Trash ang pinalitan.
 Dumadaan sa pansamantalang file ang bawat kopya: kung maputol, nananatili ang maayos na file.
@@ -574,7 +574,7 @@ Mở máy chủ trong một khung, ngay cạnh các thư mục trên Mac.
 Khoảng 200 cột
 Kích thước ảnh, thông số chụp, codec, thẻ: chọn nội dung để xem, sắp xếp và gom nhóm.
 Bảy phong cách, một cú nhấp.
-Từ Grafite trầm tĩnh đến Synthwave rực neon. Chọn một kiểu và xem cửa sổ thay đổi.
+Từ Graphite trầm tĩnh đến Synthwave rực neon. Chọn một kiểu và xem cửa sổ thay đổi.
 Tệp của bạn là trên hết.
 Nếu tệp đã tồn tại, TurboFold sẽ hỏi bạn. Tệp bị thay thế sẽ vào Thùng rác.
 Mọi bản sao đều qua một tệp tạm: nếu bị gián đoạn, tệp tốt vẫn ở nguyên chỗ.

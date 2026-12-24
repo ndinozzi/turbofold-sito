@@ -2,8 +2,8 @@
 Vale per il sito turbofold.com e per l'applicazione TurboFold per Mac. Ultimo aggiornamento: {data}.
 
 ## In breve
-- TurboFold non ha registrazione, pubblicità né tracciamento.
-- Le versioni più recenti scaricate da turbofold.com possono inviare statistiche d'uso anonime. Puoi spegnerle quando vuoi.
+- TurboFold non chiede di registrarti e non mostra pubblicità.
+- L'app scaricata da turbofold.com raccoglie statistiche d'uso anonime con PostHog. Sono accese in partenza e puoi spegnerle quando vuoi.
 - I tuoi file, le tue password e i tuoi account non arrivano mai a chi sviluppa TurboFold.
 - Il sito non usa cookie. Ricorda solo la lingua che scegli, nel tuo browser.
 - Il sito, gli aggiornamenti e le statistiche passano da tre fornitori, OVHcloud, GitHub e PostHog, che ricevono il tuo indirizzo IP.
@@ -27,18 +27,6 @@ TurboFold lavora sul tuo Mac. Chi la sviluppa non può vedere i tuoi file, i lor
 
 **Aggiornamenti.** Poco dopo l'avvio e poi una volta al giorno, TurboFold chiede a GitHub se esiste una nuova versione. GitHub riceve il tuo indirizzo IP e la versione di TurboFold che usi. Puoi spegnere il controllo giornaliero in Impostazioni → Generali → Aggiornamenti. La base giuridica è il legittimo interesse a tenere l'app sicura e aggiornata.
 
-**Statistiche d'uso.** Servono a capire quali funzioni si usano e che cosa migliorare. Le versioni fino alla 1.0 (build 224) non ne inviano, e non ne invia nemmeno l'edizione per l'App Store. Nelle versioni che le contengono sono accese in partenza.
-
-- **Quando partono.** Una volta al primo avvio, poi un riepilogo per ogni giorno in cui usi l'app.
-- **Che cosa contengono.** La versione di TurboFold e di macOS e la lingua dell'app. Nel riepilogo anche quante volte hai usato alcune funzioni (ricerca, anteprima, FTP, cloud, ZIP, carrello, mappa del disco, analisi dello spazio, sincronizzazione, TurboShot, guida, disposizioni dei pannelli e raggruppamenti), quanti errori ci sono stati per categoria e da quanto tempo usi l'app, a fasce (per esempio 8-30 giorni).
-- **Che cosa non contengono mai.** Nomi di file, cartelle o dischi, percorsi, testi cercati, indirizzi di server, account, nome del Mac o dell'utente, numero di serie, testo degli errori, catture.
-- **Perché sono anonime.** Ogni invio ha un identificativo casuale diverso: due invii dello stesso Mac non si possono collegare tra loro.
-- **Chi le riceve.** PostHog, che le tratta per conto del titolare su server a Francoforte, in Germania. Come ogni servizio in rete, durante l'invio riceve l'indirizzo IP; TurboFold gli chiede di non ricavarne la posizione.
-- **Per quanto tempo.** Per il tempo utile a confrontare le versioni dell'app.
-- **Come spegnerle.** In Impostazioni → Generali → Privacy, togli «Statistiche d'uso anonime». Da quel momento non parte più nulla e i dati in attesa di invio vengono cancellati dal Mac.
-
-La base giuridica è il legittimo interesse a migliorare l'app. Spegnendo le statistiche ti opponi al trattamento, senza dover dare spiegazioni.
-
 **TurboShot.** È spento finché non lo attivi e nessuna cattura parte da sola. Immagini, video e testo riconosciuto restano sul tuo Mac: anche il riconoscimento del testo avviene lì. Le catture stanno nella cartella Immagini/TurboFold, o in quella che scegli. Le immagini originali, i segni e il testo letto stanno in una cartella dell'app sul Mac. Se metti una cattura in iCloud, su un sito FTP o in un'altra app, valgono le regole di quel servizio.
 
 **Permessi di macOS.** TurboFold li chiede solo per le funzioni che usi. «Registrazione schermo» serve a TurboShot per catturare. Microfono e videocamera servono solo per i video in cui li accendi. «Accessibilità» serve a spostare e disporre le finestre, a riconoscere le parti di una finestra da catturare e a far scorrere le pagine da sole. Puoi toglierli in qualsiasi momento nelle Impostazioni di Sistema.
@@ -50,6 +38,19 @@ La base giuridica è il legittimo interesse a migliorare l'app. Spegnendo le sta
 **Server e rete locale.** Quando ti colleghi a un server FTP o SFTP, a un NAS o a un'unità di rete, i dati viaggiano tra il tuo Mac e quel server. Il protocollo FTP semplice non è cifrato: se puoi, usa FTPS o SFTP.
 
 **Memoria locale.** TurboFold ricorda sul Mac le cartelle che apri più spesso, per proportele nella ricerca. Questo elenco non lascia il Mac.
+
+## Statistiche d'uso anonime
+L'app scaricata da turbofold.com raccoglie statistiche d'uso anonime con il servizio PostHog. Servono a capire quali funzioni si usano e che cosa migliorare. Sono accese in partenza. L'edizione per l'App Store e le versioni fino alla 1.0 (build 224) non ne inviano.
+
+- **Quando partono.** Un messaggio al primo avvio. Poi un solo riepilogo per ogni giorno in cui usi le funzioni che contiamo, inviato a giornata finita.
+- **Che cosa contengono.** La versione di TurboFold, la versione di macOS e la lingua dell'app. Il riepilogo aggiunge quante volte hai usato alcune funzioni (ricerca, anteprima, FTP, cloud, ZIP, carrello, mappa del disco, analisi dello spazio, sincronizzazione, TurboShot, guida, disposizioni dei pannelli e raggruppamenti), quanti errori ci sono stati per categoria e da quanto tempo usi l'app, a fasce (per esempio 8-30 giorni).
+- **Che cosa non contengono mai.** Nomi di file, cartelle o dischi, percorsi, testi cercati, indirizzi di server, account, nome del Mac o dell'utente, numero di serie, testo degli errori, catture.
+- **Perché sono anonime.** Non creiamo un profilo e non diamo un codice fisso al tuo Mac: ogni messaggio ha un identificativo casuale diverso, quindi due messaggi dello stesso Mac non si possono collegare tra loro.
+- **Chi le riceve.** PostHog, che le tratta per conto del titolare su server a Francoforte, in Germania. Come ogni servizio in rete, durante l'invio riceve l'indirizzo IP; TurboFold gli chiede di non ricavarne la posizione.
+- **Per quanto tempo.** Per il tempo utile a confrontare le versioni dell'app.
+- **Come spegnerle.** In Impostazioni → Generali → Privacy, togli «Statistiche d'uso anonime». Da quel momento non parte più nulla e i dati in attesa di invio vengono cancellati dal Mac.
+
+La base giuridica è il legittimo interesse a migliorare l'app. Spegnendo le statistiche ti opponi al trattamento, senza dover dare spiegazioni.
 
 ## Google Drive
 Il collegamento a Google Drive è facoltativo e parte solo se lo attivi tu.

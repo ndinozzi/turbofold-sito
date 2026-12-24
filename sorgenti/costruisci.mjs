@@ -10,7 +10,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 
 /* Lingue: ogni blocco «## codice|Nome» ha una riga per ogni chiave, nello stesso ordine.
    Italiano e inglese devono essere completi. Nelle altre lingue le righe in fondo possono mancare: al loro posto va l'inglese. */
-const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir t6 b6 ass demo2 cartT cartB k5 shT shB sh1 sh2 sh3 sh4 shGo shN zipT zipB z1 z2 z3 utT utB u1 u1b u2 u2b u3 u3b utN moT mo1 mo2 mo3 mo4 mo5 s1b lgA'.split(' ');
+const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir t6 b6 ass demo2 k5 shT shB shGo shN s1b hubT hubB hubA lgA'.split(' ');
 const DESTRA = ['ar', 'he', 'fa', 'ur'];
 const LINGUE = fs.readdirSync(path.join(QUI, 'lingue')).sort().flatMap((f) => leggi('lingue/' + f).split(/^## /m).slice(1)).map((b) => {
   const [testa, ...righe] = b.trimEnd().split('\n'), [code, name] = testa.split('|'), rtl = DESTRA.includes(code);
@@ -163,6 +163,53 @@ const GOOGLE_SHOT = {
   }
 }
 
+/* Pagine delle funzioni, in italiano e in inglese: sorgenti/funzioni.dc.html */
+{
+  const ds = leggi('funzioni.dc.html'), lg = ds.match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
+  const riga = (x) => x.match(/^const MENU = .*$/m)[0];
+  if (riga(ds) !== riga(dc) || riga(ds) !== riga(leggi('turboshot.dc.html'))) throw new Error('il menu delle funzioni non e\' uguale in home, turboshot e funzioni');
+  const cs = carattere + ds.match(/<style>([\s\S]*?)<\/style>/)[1], md = albero(ds.slice(ds.indexOf('</helmet>') + 9, ds.indexOf('</x-dc>')));
+  const S = new Function('window', 'navigator', `${BASE}${lg}\n${runtime}\nreturn { Component, disegna, PAGINE, MENU };`)({ TF_SITO: true }, { languages: ['en'] });
+  const aj = `(() => {\nwindow.TF_SITO = true;\n${BASE}${lg}\n${runtime}\nconst MODELLO = ${JSON.stringify(md)};\navvia(Component, MODELLO, document.getElementById('pagina'), document.documentElement.lang, '', { startPage: document.documentElement.dataset.pagina });\n})();\n`;
+  scrivi('pagine-funzioni.js', aj); scrivi('pagine-funzioni.css', cs);
+  const via = (id, l) => { const v = S.MENU.flatMap((m) => m.v).find((x) => x[1] === id); return `/${l}/${l === 'it' ? 'funzioni' : 'features'}/${v && id ? v[l === 'it' ? 0 : 1] + '/' : ''}`; };
+  for (const id of ['', ...S.PAGINE.map((x) => x.id)]) for (const l of ['it', 'en']) {
+    const p = new S.Component({ startLang: l, startPage: id || 'indice' }), q = S.PAGINE.find((x) => x.id === id), url = SITO + via(id, l), k = l === 'it' ? 0 : 1;
+    p.setState = () => {};
+    const titolo = q ? `${q.n[k]} · TurboFold ${k ? 'for Mac' : 'per Mac'}` : k ? 'Features · TurboFold for Mac' : 'Funzioni · TurboFold per Mac', descr = q ? q.p[k] : k ? 'Everything TurboFold can do on your Mac, and what it doesn\'t: panes, search, ZIP, FTP, batch rename, TurboShot and more.' : 'Tutto quello che TurboFold sa fare sul Mac, e quello che non fa: pannelli, ricerca, ZIP, FTP, rinomina multipla, TurboShot e altro.';
+    indirizzi.push(url);
+    scrivi(via(id, l).slice(1) + 'index.html', `<!doctype html>
+<html lang="${l}" data-pagina="${id || 'indice'}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titolo)}</title>
+<meta name="description" content="${esc(descr)}">
+<link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="it" href="${SITO}${via(id, 'it')}">
+<link rel="alternate" hreflang="en" href="${SITO}${via(id, 'en')}">
+<link rel="alternate" hreflang="x-default" href="${SITO}${via(id, 'en')}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TurboFold">
+<meta property="og:title" content="${esc(titolo)}">
+<meta property="og:description" content="${esc(descr)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITO}/anteprima.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#011638">
+<link rel="icon" href="/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icona.png">
+<link rel="stylesheet" href="/pagine-funzioni.css?v=${v(cs)}">
+</head>
+<body>
+<div id="pagina">${S.disegna(md, p.renderVals(), [])}</div>
+<script src="/pagine-funzioni.js?v=${v(aj)}"></script>
+</body>
+</html>
+`);
+  }
+}
+
 /* Documenti: sorgenti/documenti/*.md, in italiano e in inglese. Dati del titolare in titolare.json */
 const TIT = JSON.parse(leggi('documenti/titolare.json'));
 if (!/^[^@\s]+@[^@\s]+\.\w+$/.test(TIT.email)) {
@@ -248,7 +295,7 @@ const dmg = ((await risposta.json()).assets || []).map((a) => a.browser_download
 if (!/^https:\/\/github\.com\/ndinozzi\/TurboFold-aggiornamenti\/releases\/download\/[\w./-]+\.dmg$/.test(dmg || '')) throw new Error('nessun .dmg nell\'ultima versione');
 fs.writeFileSync(path.join(QUI, '..', 'ultima-versione.txt'), dmg);
 console.log('Download: ' + dmg);
-scrivi('.htaccess', `DirectoryIndex index.html
+scrivi('.htaccess', `<IfModule mod_negotiation.c>\nOptions -MultiViews\n</IfModule>\nDirectoryIndex index.html
 ErrorDocument 404 /index.html
 AddDefaultCharset utf-8
 <IfModule mod_rewrite.c>

@@ -34,7 +34,7 @@ FTP และ SFTP
 ราว 200 คอลัมน์
 ขนาดภาพ ข้อมูลกล้อง ตัวแปลงสัญญาณ แท็ก: เลือกสิ่งที่จะดู เรียง และจัดกลุ่ม
 เจ็ดสไตล์ คลิกเดียว
-จาก Grafite เรียบขรึมถึงนีออนของ Synthwave เลือกสักแบบแล้วดูหน้าต่างเปลี่ยน
+จาก Graphite เรียบขรึมถึงนีออนของ Synthwave เลือกสักแบบแล้วดูหน้าต่างเปลี่ยน
 ไฟล์ของคุณมาก่อน
 ถ้ามีไฟล์อยู่แล้ว TurboFold จะถาม ไฟล์ที่ถูกแทนที่จะไปอยู่ในถังขยะ
 ทุกสำเนาผ่านไฟล์ชั่วคราวก่อน หากหยุดกลางคัน ไฟล์เดิมที่ดีจะยังอยู่ที่เดิม
@@ -94,7 +94,7 @@ FTP 和 SFTP
 约 200 种列
 照片尺寸、拍摄数据、编解码器、标签：自由选择显示、排序和分组的内容。
 七种样式，一键切换。
-从沉稳的 Grafite 到霓虹的 Synthwave。选一种，看窗口随之变化。
+从沉稳的 Graphite 到霓虹的 Synthwave。选一种，看窗口随之变化。
 你的文件，始终优先。
 文件已存在时，TurboFold 会先询问。被替换的文件会移到废纸篓。
 每次拷贝都先写入临时文件：即使中断，原有的完好文件仍在原处。
@@ -154,7 +154,7 @@ FTP 和 SFTP
 約 200 種欄位
 照片尺寸、拍攝資料、編解碼器、標籤：自由選擇顯示、排序和分組的內容。
 七種樣式，一鍵切換。
-從沉穩的 Grafite 到霓虹的 Synthwave。選一種，看視窗隨之變化。
+從沉穩的 Graphite 到霓虹的 Synthwave。選一種，看視窗隨之變化。
 你的檔案，永遠優先。
 檔案已存在時，TurboFold 會先詢問。被取代的檔案會移到垃圾桶。
 每次拷貝都先寫入暫存檔：即使中斷，原本完好的檔案仍在原處。
@@ -214,7 +214,7 @@ FTP と SFTP
 約 200 種類の列
 写真の寸法、撮影データ、コーデック、タグ。表示、並べ替え、グループ化を自由に。
 7 つのスタイルを、ワンクリックで。
-落ち着いた Grafite から、ネオンの Synthwave まで。選ぶとウインドウが変わります。
+落ち着いた Graphite から、ネオンの Synthwave まで。選ぶとウインドウが変わります。
 何よりも、あなたのファイル。
 同じファイルがあれば、TurboFold は確認します。置き換えたファイルはゴミ箱へ。
 コピーはまず一時ファイルへ。中断しても、元の正しいファイルはそのまま残ります。
@@ -274,7 +274,7 @@ Mac 폴더 바로 옆 패널에서 서버를 여세요.
 약 200개의 열
 사진 크기, 촬영 정보, 코덱, 태그: 보고 정렬하고 묶을 항목을 고르세요.
 일곱 가지 스타일, 한 번의 클릭.
-차분한 Grafite부터 네온빛 Synthwave까지. 하나를 골라 창이 바뀌는 모습을 보세요.
+차분한 Graphite부터 네온빛 Synthwave까지. 하나를 골라 창이 바뀌는 모습을 보세요.
 무엇보다 파일이 먼저입니다.
 같은 파일이 있으면 TurboFold가 물어봅니다. 바뀐 파일은 휴지통으로 갑니다.
 모든 복사는 임시 파일을 거칩니다. 중단되어도 온전한 파일은 제자리에 있습니다.
@@ -334,7 +334,7 @@ FTP och SFTP
 Omkring 200 kolumner
 Bildmått, kameradata, kodekar, taggar: välj vad du vill se, sortera och gruppera.
 Sju stilar, ett klick.
-Från återhållna Grafite till Synthwave i neon. Välj en och se fönstret förändras.
+Från återhållna Graphite till Synthwave i neon. Välj en och se fönstret förändras.
 Dina filer först.
 Finns filen redan frågar TurboFold dig. Den du ersätter hamnar i papperskorgen.
 Varje kopia går via en temporär fil: om den avbryts ligger den fungerande filen kvar.
@@ -394,7 +394,7 @@ FTP og SFTP
 Omkring 200 kolonner
 Fotomål, kameradata, codecs, mærker: vælg, hvad du vil se, sortere og gruppere.
 Syv stilarter, ét klik.
-Fra afdæmpede Grafite til Synthwave i neon. Vælg en, og se vinduet skifte.
+Fra afdæmpede Graphite til Synthwave i neon. Vælg en, og se vinduet skifte.
 Dine filer først.
 Findes filen allerede, spørger TurboFold. Den, du erstatter, ryger i papirkurven.
 Hver kopi går via en midlertidig fil: bliver den afbrudt, bliver den gode liggende.
@@ -454,7 +454,7 @@ FTP og SFTP
 Rundt 200 kolonner
 Bildemål, kameradata, kodeker, etiketter: velg hva du vil se, sortere og gruppere.
 Sju stiler, ett klikk.
-Fra nøkterne Grafite til Synthwave i neon. Velg en og se vinduet forandre seg.
+Fra nøkterne Graphite til Synthwave i neon. Velg en og se vinduet forandre seg.
 Filene dine først.
 Finnes filen fra før, spør TurboFold. Den du erstatter, havner i papirkurven.
 Hver kopi går via en midlertidig fil: blir den avbrutt, blir den gode liggende.
@@ -514,7 +514,7 @@ Avaa palvelin paneeliin, Macin kansioiden viereen.
 Noin 200 saraketta
 Kuvien mitat, kuvaustiedot, koodekit, tunnisteet: valitse, mitä näet, järjestät ja ryhmittelet.
 Seitsemän tyyliä, yksi klikkaus.
-Hillitystä Grafitesta neonhohtoiseen Synthwaveen. Valitse yksi ja katso, miten ikkuna muuttuu.
+Hillitystä Graphitesta neonhohtoiseen Synthwaveen. Valitse yksi ja katso, miten ikkuna muuttuu.
 Tiedostosi ensin.
 Jos tiedosto on jo olemassa, TurboFold kysyy. Korvattu tiedosto menee roskakoriin.
 Jokainen kopio kulkee väliaikaisen tiedoston kautta: jos se keskeytyy, ehjä tiedosto säilyy paikallaan.
@@ -574,7 +574,7 @@ Fungua seva kwenye paneli, kando ya folda za Mac yako.
 Takriban safu wima 200
 Vipimo vya picha, data ya kamera, kodeki, lebo: chagua cha kuona, kupanga na kuweka katika makundi.
 Mitindo saba, mbofyo mmoja.
-Kutoka Grafite tulivu hadi neoni ya Synthwave. Chagua mmoja uone dirisha likibadilika.
+Kutoka Graphite tulivu hadi neoni ya Synthwave. Chagua mmoja uone dirisha likibadilika.
 Faili zako kwanza.
 Ikiwa faili tayari ipo, TurboFold hukuuliza. Unayobadilisha huenda kwenye Taka.
 Kila nakala hupitia faili ya muda: ikikatizwa, faili nzuri hubaki mahali pake.
