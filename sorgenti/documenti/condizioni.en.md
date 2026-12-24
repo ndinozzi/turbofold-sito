@@ -28,11 +28,13 @@ Your files are yours and you are responsible for them. TurboFold can copy, move,
 
 Use TurboFold only with files, servers and accounts you are entitled to access.
 
+With TurboShot, you decide what to capture and record. Before recording other people, their voice or other people's content, make sure you have the right to do so. To hide confidential details, use the solid cover: a blur may not be enough.
+
 ## Other people's services
 iCloud, Google Drive, Dropbox, Amazon S3 and the servers you connect to belong to their providers and have their own terms. The author is not responsible for their costs, interruptions or changes.
 
 ## Updates
-TurboFold checks for new versions and offers them to you. Features may change. The author may stop developing or distributing it: you can keep using the copy you have installed, with no guarantee that it will work with future versions of macOS.
+TurboFold checks for new versions and offers them to you. Usage statistics, where present, are described in the [Privacy policy](https://turbofold.com/en/privacy/). Features may change. The author may stop developing or distributing it: you can keep using the copy you have installed, with no guarantee that it will work with future versions of macOS.
 
 ## Warranties and liability
 TurboFold is offered free of charge, as is. To the extent permitted by law, the author does not guarantee that it is free of errors or suitable for a particular purpose, and has no obligation to provide support.
