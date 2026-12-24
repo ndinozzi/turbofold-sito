@@ -34,7 +34,7 @@ Otevřete server v panelu, hned vedle složek v Macu.
 Asi 200 sloupců
 Rozměry fotek, údaje z fotoaparátu, kodeky, značky: vyberte, co chcete vidět, řadit a seskupovat.
 Sedm stylů, jedno kliknutí.
-Od střídmého Grafite po neonový Synthwave. Vyberte si a sledujte, jak se okno změní.
+Od střídmého Graphite po neonový Synthwave. Vyberte si a sledujte, jak se okno změní.
 Vaše soubory na prvním místě.
 Pokud soubor už existuje, TurboFold se zeptá. Nahrazený soubor jde do koše.
 Každá kopie jde přes dočasný soubor: když se přeruší, ten správný zůstane na místě.
@@ -94,7 +94,7 @@ Otvorte server v paneli, hneď vedľa priečinkov v Macu.
 Asi 200 stĺpcov
 Rozmery fotiek, údaje z fotoaparátu, kodeky, značky: vyberte, čo chcete vidieť, triediť a zoskupovať.
 Sedem štýlov, jedno kliknutie.
-Od striedmeho Grafite po neónový Synthwave. Vyberte si a sledujte, ako sa okno zmení.
+Od striedmeho Graphite po neónový Synthwave. Vyberte si a sledujte, ako sa okno zmení.
 Vaše súbory sú na prvom mieste.
 Ak súbor už existuje, TurboFold sa opýta. Nahradený súbor ide do koša.
 Každá kópia ide cez dočasný súbor: ak sa preruší, ten správny zostane na mieste.
@@ -154,7 +154,7 @@ Nyiss meg egy szervert az egyik panelen, a Mac mappái mellett.
 Körülbelül 200 oszlop
 Képméret, fényképezési adatok, kodekek, címkék: válaszd ki, mit látsz, rendezel és csoportosítasz.
 Hét stílus, egy kattintás.
-A visszafogott Grafite-tól a neon Synthwave-ig. Válassz egyet, és nézd, hogyan változik az ablak.
+A visszafogott Graphite-tól a neon Synthwave-ig. Válassz egyet, és nézd, hogyan változik az ablak.
 Első a fájljaid biztonsága.
 Ha egy fájl már létezik, a TurboFold megkérdez. A lecserélt fájl a Kukába kerül.
 Minden másolat előbb ideiglenes fájlba kerül: ha megszakad, a jó fájl a helyén marad.
@@ -214,7 +214,7 @@ Otvori poslužitelj u oknu, odmah uz mape na Macu.
 Oko 200 stupaca
 Dimenzije fotografija, podaci kamere, kodeci, oznake: biraj što vidiš, razvrstavaš i grupiraš.
 Sedam stilova, jedan klik.
-Od suzdržanog Grafite do neonskog Synthwavea. Odaberi jedan i gledaj kako se prozor mijenja.
+Od suzdržanog Graphite do neonskog Synthwavea. Odaberi jedan i gledaj kako se prozor mijenja.
 Tvoje datoteke su na prvom mjestu.
 Ako datoteka već postoji, TurboFold te pita. Zamijenjena odlazi u smeće.
 Svaka kopija prolazi kroz privremenu datoteku: ako se prekine, dobra ostaje na mjestu.
@@ -274,7 +274,7 @@ FTP и SFTP
 Око 200 колона
 Димензије фотографија, подаци камере, кодеци, ознаке: бирај шта видиш, сортираш и групишеш.
 Седам стилова, један клик.
-Од сведеног Grafite до неонског Synthwave. Изабери један и гледај како се прозор мења.
+Од сведеног Graphite до неонског Synthwave. Изабери један и гледај како се прозор мења.
 Твоје датотеке су на првом месту.
 Ако датотека већ постоји, TurboFold те пита. Замењена одлази у отпад.
 Свака копија пролази кроз привремену датотеку: ако се прекине, добра остаје на месту.
@@ -334,7 +334,7 @@ FTP и SFTP
 Около 200 колони
 Размери на снимки, данни от камерата, кодеци, етикети: избери какво да виждаш, сортираш и групираш.
 Седем стила, едно щракване.
-От сдържания Grafite до неоновия Synthwave. Избери един и виж как прозорецът се променя.
+От сдържания Graphite до неоновия Synthwave. Избери един и виж как прозорецът се променя.
 Файловете ти са на първо място.
 Ако файлът вече съществува, TurboFold те пита. Замененият отива в кошчето.
 Всяко копие минава през временен файл: при прекъсване добрият остава на мястото си.
@@ -394,7 +394,7 @@ FTP и SFTP
 Около 200 столбцов
 Размеры фото, данные съёмки, кодеки, теги: выбирайте, что показывать, сортировать и группировать.
 Семь стилей, один клик.
-От строгого Grafite до неонового Synthwave. Выберите стиль и посмотрите, как меняется окно.
+От строгого Graphite до неонового Synthwave. Выберите стиль и посмотрите, как меняется окно.
 Ваши файлы на первом месте.
 Если файл уже есть, TurboFold спросит. Заменённый отправится в Корзину.
 Каждая копия сначала пишется во временный файл: при сбое исправный останется на месте.
@@ -454,7 +454,7 @@ FTP і SFTP
 Близько 200 стовпців
 Розміри фото, дані зйомки, кодеки, теги: обирайте, що показувати, сортувати й групувати.
 Сім стилів, один клік.
-Від стриманого Grafite до неонового Synthwave. Оберіть стиль і подивіться, як змінюється вікно.
+Від стриманого Graphite до неонового Synthwave. Оберіть стиль і подивіться, як змінюється вікно.
 Ваші файли на першому місці.
 Якщо файл уже існує, TurboFold запитає. Замінений потрапить у Смітник.
 Кожна копія спершу пишеться в тимчасовий файл: у разі збою справний залишиться на місці.
@@ -514,7 +514,7 @@ FTP και SFTP
 Περίπου 200 στήλες
 Διαστάσεις φωτογραφιών, στοιχεία λήψης, codec, ετικέτες: διάλεξε τι βλέπεις, ταξινομείς και ομαδοποιείς.
 Επτά στιλ, ένα κλικ.
-Από το λιτό Grafite ως το νέον του Synthwave. Διάλεξε ένα και δες το παράθυρο να αλλάζει.
+Από το λιτό Graphite ως το νέον του Synthwave. Διάλεξε ένα και δες το παράθυρο να αλλάζει.
 Πρώτα τα αρχεία σου.
 Αν ένα αρχείο υπάρχει ήδη, το TurboFold σε ρωτά. Αυτό που αντικαθιστάς πηγαίνει στον Κάδο.
 Κάθε αντίγραφο περνά από προσωρινό αρχείο: αν διακοπεί, το καλό μένει στη θέση του.
@@ -574,7 +574,7 @@ Bir sunucuyu bölmede, Mac klasörlerinin yanında aç.
 Yaklaşık 200 sütun
 Fotoğraf boyutları, çekim bilgileri, kodekler, etiketler: neyi göreceğini, sıralayacağını ve gruplayacağını seç.
 Yedi stil, tek tık.
-Sade Grafite’den neon Synthwave’e. Birini seç ve pencerenin değişimini izle.
+Sade Graphite’den neon Synthwave’e. Birini seç ve pencerenin değişimini izle.
 Önce dosyaların.
 Bir dosya zaten varsa TurboFold sana sorar. Değiştirdiğin dosya Çöp Sepeti’ne gider.
 Her kopya önce geçici bir dosyaya yazılır: yarıda kesilirse sağlam olan yerinde kalır.

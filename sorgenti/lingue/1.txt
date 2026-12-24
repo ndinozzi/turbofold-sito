@@ -106,7 +106,7 @@ Open a server in a pane, right next to your Mac folders.
 About 200 columns
 Photo dimensions, camera data, codecs, tags: choose what to see, sort and group.
 Seven styles, one click.
-From sober Grafite to neon Synthwave. Pick one and watch the window change.
+From sober Graphite to neon Synthwave. Pick one and watch the window change.
 Your files come first.
 If a file already exists, TurboFold asks you. The one you replace goes to the Trash.
 Every copy goes through a temporary file: if it's interrupted, the good one stays put.
@@ -178,7 +178,7 @@ Abre un servidor en un panel, junto a las carpetas del Mac.
 Unas 200 columnas
 Tamaño de las fotos, datos de cámara, códecs, etiquetas: elige qué ver, ordenar y agrupar.
 Siete estilos, un clic.
-Del sobrio Grafite al neón de Synthwave. Elige uno y mira cómo cambia la ventana.
+Del sobrio Graphite al neón de Synthwave. Elige uno y mira cómo cambia la ventana.
 Primero, tus archivos.
 Si un archivo ya existe, TurboFold te pregunta. El que sustituyes va a la Papelera.
 Cada copia pasa por un archivo temporal: si se interrumpe, el bueno sigue en su sitio.
@@ -238,7 +238,7 @@ Abra um servidor em um painel, ao lado das pastas do Mac.
 Cerca de 200 colunas
 Dimensões das fotos, dados da câmera, codecs, etiquetas: escolha o que ver, ordenar e agrupar.
 Sete estilos, um clique.
-Do sóbrio Grafite ao neon do Synthwave. Escolha um e veja a janela mudar.
+Do sóbrio Graphite ao neon do Synthwave. Escolha um e veja a janela mudar.
 Seus arquivos em primeiro lugar.
 Se um arquivo já existe, o TurboFold pergunta. O que você substitui vai para o Lixo.
 Cada cópia passa por um arquivo temporário: se for interrompida, o arquivo bom continua no lugar.
@@ -298,7 +298,7 @@ Ouvrez un serveur dans un volet, à côté des dossiers du Mac.
 Environ 200 colonnes
 Dimensions des photos, données de prise de vue, codecs, tags : choisissez quoi afficher, trier et regrouper.
 Sept styles, un clic.
-Du sobre Grafite au néon de Synthwave. Choisissez-en un et regardez la fenêtre changer.
+Du sobre Graphite au néon de Synthwave. Choisissez-en un et regardez la fenêtre changer.
 Vos fichiers d’abord.
 Si un fichier existe déjà, TurboFold vous demande. Celui que vous remplacez va dans la corbeille.
 Chaque copie passe par un fichier temporaire : en cas d’interruption, le bon reste en place.
@@ -358,7 +358,7 @@ FTP und SFTP
 Rund 200 Spalten
 Bildmaße, Kameradaten, Codecs, Tags: Wähle, was du sehen, sortieren und gruppieren willst.
 Sieben Stile, ein Klick.
-Vom schlichten Grafite bis zum Neon von Synthwave. Wähle einen und sieh, wie sich das Fenster ändert.
+Vom schlichten Graphite bis zum Neon von Synthwave. Wähle einen und sieh, wie sich das Fenster ändert.
 Deine Dateien zuerst.
 Gibt es eine Datei schon, fragt TurboFold nach. Die ersetzte Datei kommt in den Papierkorb.
 Jede Kopie läuft über eine temporäre Datei: Bricht sie ab, bleibt die gute an ihrem Platz.
@@ -418,7 +418,7 @@ Open een server in een paneel, naast de mappen van je Mac.
 Ongeveer 200 kolommen
 Fotoafmetingen, cameragegevens, codecs, tags: kies wat je wilt zien, sorteren en groeperen.
 Zeven stijlen, één klik.
-Van het ingetogen Grafite tot het neon van Synthwave. Kies er een en zie het venster veranderen.
+Van het ingetogen Graphite tot het neon van Synthwave. Kies er een en zie het venster veranderen.
 Je bestanden gaan voor.
 Bestaat een bestand al, dan vraagt TurboFold het je. Wat je vervangt gaat naar de prullenmand.
 Elke kopie loopt via een tijdelijk bestand: bij een onderbreking blijft het goede bestand staan.
@@ -478,7 +478,7 @@ Obre un servidor en un panell, al costat de les carpetes del Mac.
 Unes 200 columnes
 Mides de les fotos, dades de càmera, còdecs, etiquetes: tria què veure, ordenar i agrupar.
 Set estils, un clic.
-Del sobri Grafite al neó de Synthwave. Tria’n un i mira com canvia la finestra.
+Del sobri Graphite al neó de Synthwave. Tria’n un i mira com canvia la finestra.
 Primer, els teus fitxers.
 Si un fitxer ja existeix, TurboFold t’ho pregunta. El que substitueixes va a la Paperera.
 Cada còpia passa per un fitxer temporal: si s’interromp, el bo es queda al seu lloc.
@@ -538,7 +538,7 @@ Deschide un server într-un panou, lângă dosarele din Mac.
 Circa 200 de coloane
 Dimensiunile fotografiilor, date de la cameră, codecuri, etichete: alege ce vezi, sortezi și grupezi.
 Șapte stiluri, un clic.
-De la sobrul Grafite la neonul Synthwave. Alege unul și privește cum se schimbă fereastra.
+De la sobrul Graphite la neonul Synthwave. Alege unul și privește cum se schimbă fereastra.
 Fișierele tale, pe primul loc.
 Dacă un fișier există deja, TurboFold te întreabă. Cel înlocuit ajunge în Coș.
 Fiecare copie trece printr-un fișier temporar: dacă se întrerupe, cel bun rămâne la locul lui.
@@ -598,7 +598,7 @@ Otwórz serwer w panelu, tuż obok folderów na Macu.
 Około 200 kolumn
 Wymiary zdjęć, dane aparatu, kodeki, tagi: wybierz, co widzisz, sortujesz i grupujesz.
 Siedem stylów, jedno kliknięcie.
-Od stonowanego Grafite po neonowy Synthwave. Wybierz i zobacz, jak zmienia się okno.
+Od stonowanego Graphite po neonowy Synthwave. Wybierz i zobacz, jak zmienia się okno.
 Najpierw Twoje pliki.
 Jeśli plik już istnieje, TurboFold zapyta. Zastąpiony plik trafia do Kosza.
 Każda kopia powstaje najpierw jako plik tymczasowy: po przerwaniu dobry plik zostaje na miejscu.
