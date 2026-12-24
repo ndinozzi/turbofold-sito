@@ -8,16 +8,21 @@ const leggi = (f) => fs.readFileSync(path.join(QUI, f), 'utf8');
 const scrivi = (f, s) => { const p = path.join(OUT, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
 fs.rmSync(OUT, { recursive: true, force: true });
 
-/* Lingue: ogni blocco «## codice|Nome» ha una riga per ogni chiave, nello stesso ordine */
-const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir t6 b6'.split(' ');
+/* Lingue: ogni blocco «## codice|Nome» ha una riga per ogni chiave, nello stesso ordine.
+   Italiano e inglese devono essere completi. Nelle altre lingue le righe in fondo possono mancare: al loro posto va l'inglese. */
+const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir t6 b6 ass demo2 cartT cartB k5 shT shB sh1 sh2 sh3 sh4 shGo shN zipT zipB z1 z2 z3 utT utB u1 u1b u2 u2b u3 u3b utN moT mo1 mo2 mo3 mo4 mo5 s1b lgA'.split(' ');
 const DESTRA = ['ar', 'he', 'fa', 'ur'];
 const LINGUE = fs.readdirSync(path.join(QUI, 'lingue')).sort().flatMap((f) => leggi('lingue/' + f).split(/^## /m).slice(1)).map((b) => {
   const [testa, ...righe] = b.trimEnd().split('\n'), [code, name] = testa.split('|'), rtl = DESTRA.includes(code);
-  if (righe.length !== CHIAVI.length || righe.some((r) => !r.trim())) throw new Error(`${code}: ${righe.length} righe invece di ${CHIAVI.length}`);
+  if (righe.length > CHIAVI.length || (['it', 'en'].includes(code) && righe.length < CHIAVI.length) || righe.some((r) => !r.trim())) throw new Error(`${code}: ${righe.length} righe invece di ${CHIAVI.length}`);
   const t = {};
-  CHIAVI.forEach((k, i) => { t[k] = rtl ? righe[i].replace(/(\*\.pdf|[CDE]:\\?|(?<![\w.])[*?](?=\s))/g, '\u2066$1\u2069') : righe[i]; });
+  CHIAVI.slice(0, righe.length).forEach((k, i) => { t[k] = rtl ? righe[i].replace(/(\*\.pdf|[CDE]:\\?|(?<![\w.])[*?](?=\s))/g, '\u2066$1\u2069') : righe[i]; });
   return { code, name, rtl, t };
 });
+
+const INGLESE = LINGUE.find((l) => l.code === 'en').t;
+const mancanti = (l) => Object.fromEntries(CHIAVI.filter((k) => !(k in l.t)).map((k) => [k, INGLESE[k]]));
+for (const l of LINGUE) { const n = Object.keys(mancanti(l)).length; if (n) console.log(`${l.code}: ${n} frasi in inglese`); }
 
 /* Modello: lettura del disegno */
 const dc = leggi('home.dc.html');
@@ -72,7 +77,7 @@ const GOOGLE = {
   en: ['TurboFold: free dual-pane file manager for Mac', 'A free file manager for Mac in the style of Windows File Explorer: drive letters, two panes, tabs, folder sync, batch rename, FTP and SFTP.'],
 };
 function pagina(l, radice) {
-  const elenco = LINGUE.map((x) => (x.code === l.code ? x : { code: x.code, name: x.name, rtl: x.rtl }));
+  const elenco = LINGUE.map((x) => (x.code === l.code ? x : { code: x.code, name: x.name, rtl: x.rtl, ...(x.code === 'en' ? { t: mancanti(l) } : {}) }));
   const p = new Component({ startLang: l.code });
   p.setState = () => {};
   const html = disegna(modello, p.renderVals(), []);
@@ -110,6 +115,54 @@ ${alterne}
 for (const l of LINGUE) scrivi(`${l.code}/index.html`, pagina(l, false));
 scrivi('index.html', pagina(LINGUE.find((l) => l.code === 'en'), true));
 
+/* Pagina di TurboShot, in italiano e in inglese: sorgenti/turboshot.dc.html */
+const indirizzi = [];
+const GOOGLE_SHOT = {
+  it: ['TurboShot: cattura schermo e video per Mac, gratis con TurboFold', 'Cattura aree, finestre e pagine lunghe sul Mac, aggiungi frecce, passi numerati e coperture, copia il testo dalle immagini e registra video. È dentro TurboFold.'],
+  en: ['TurboShot: screen capture and recording for Mac, free with TurboFold', 'Capture areas, windows and long pages on your Mac, add arrows, numbered steps and covers, copy text from images and record video. It\'s inside TurboFold.'],
+};
+{
+  const ds = leggi('turboshot.dc.html'), lg = ds.match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
+  const cs = carattere + ds.match(/<style>([\s\S]*?)<\/style>/)[1], md = albero(ds.slice(ds.indexOf('</helmet>') + 9, ds.indexOf('</x-dc>')));
+  const S = new Function('window', 'navigator', `${BASE}${lg}\n${runtime}\nreturn { Component, disegna };`)({}, { languages: ['en'] });
+  const aj = `(() => {\n${BASE}${lg}\n${runtime}\nconst MODELLO = ${JSON.stringify(md)};\navvia(Component, MODELLO, document.getElementById('pagina'), document.documentElement.lang, 'turboshot/');\n})();\n`;
+  scrivi('turboshot.js', aj); scrivi('turboshot.css', cs);
+  for (const l of ['it', 'en']) {
+    const p = new S.Component({ startLang: l }), url = `${SITO}/${l}/turboshot/`, [titolo, descr] = GOOGLE_SHOT[l];
+    p.setState = () => {};
+    indirizzi.push(url);
+    scrivi(`${l}/turboshot/index.html`, `<!doctype html>
+<html lang="${l}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titolo)}</title>
+<meta name="description" content="${esc(descr)}">
+<link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="it" href="${SITO}/it/turboshot/">
+<link rel="alternate" hreflang="en" href="${SITO}/en/turboshot/">
+<link rel="alternate" hreflang="x-default" href="${SITO}/en/turboshot/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TurboFold">
+<meta property="og:title" content="${esc(titolo)}">
+<meta property="og:description" content="${esc(descr)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITO}/anteprima.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#011638">
+<link rel="icon" href="/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icona.png">
+<link rel="stylesheet" href="/turboshot.css?v=${v(cs)}">
+</head>
+<body>
+<div id="pagina">${S.disegna(md, p.renderVals(), [])}</div>
+<script src="/turboshot.js?v=${v(aj)}"></script>
+</body>
+</html>
+`);
+  }
+}
+
 /* Documenti: sorgenti/documenti/*.md, in italiano e in inglese. Dati del titolare in titolare.json */
 const TIT = JSON.parse(leggi('documenti/titolare.json'));
 if (!/^[^@\s]+@[^@\s]+\.\w+$/.test(TIT.email)) {
@@ -142,12 +195,11 @@ const stileDoc = `${carattere}
 a:focus-visible{outline:3px solid #18CBFC;outline-offset:3px;border-radius:4px}
 `;
 scrivi('documenti.css', stileDoc);
-const indirizzi = [];
 for (const lg of ['it', 'en']) {
   const it = lg === 'it', via = (x, y) => `/${y}/${y === 'it' ? x[1] : x[2]}/`, T = LINGUE.find((l) => l.code === lg).t;
   for (const d of DOC) {
     const mail = TIT.email ? `<a href="mailto:${TIT.email}">${TIT.email}</a>` : `<mark>${it ? 'email da indicare' : 'email to be added'}</mark>`;
-    const testo = daMd(leggi(`documenti/${d[0]}.${lg}.md`).replace(/\{nome\}/g, TIT.nome).replace(/\{luogo\}/g, TIT['luogo_' + lg]).replace(/\{data\}/g, TIT['data_' + lg])).replace(/\{email\}/g, mail);
+    const testo = daMd(leggi(`documenti/${d[0]}.${lg}.md`).replace(/\{nome\}/g, TIT.nome).replace(/\{luogo\}/g, TIT['luogo_' + lg]).replace(/\{data\}/g, TIT[d[0] + '_' + lg] || TIT['data_' + lg])).replace(/\{email\}/g, mail);
     const titolo = testo.match(/<h1>(.*?)<\/h1>/)[1], descr = testo.match(/<p>(.*?)<\/p>/)[1].replace(/<[^>]+>/g, '');
     const altra = it ? 'en' : 'it', url = SITO + via(d, lg);
     indirizzi.push(url);
@@ -202,6 +254,9 @@ AddDefaultCharset utf-8
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule ^scarica/?$ ${dmg} [R=302,L]
+RewriteCond %{HTTP:Accept-Language} ^it [NC]
+RewriteRule ^(privacy|turboshot)/?$ /it/$1/ [R=302,L]
+RewriteRule ^(privacy|turboshot)/?$ /en/$1/ [R=302,L]
 RewriteCond %{SERVER_PORT} =80
 RewriteRule ^ https://turbofold.com%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\\. [NC]
