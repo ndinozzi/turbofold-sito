@@ -2,8 +2,8 @@
 This policy covers the turbofold.com website and the TurboFold app for Mac. Last updated: {data}.
 
 ## In short
-- TurboFold has no sign-up, no ads and no tracking.
-- The most recent versions downloaded from turbofold.com may send anonymous usage statistics. You can turn them off at any time.
+- TurboFold does not ask you to sign up and shows no ads.
+- The app downloaded from turbofold.com collects anonymous usage statistics with PostHog. They are on by default and you can turn them off at any time.
 - Your files, passwords and accounts never reach the developer of TurboFold.
 - The website uses no cookies. It only remembers the language you choose, in your browser.
 - The website, the updates and the statistics rely on three providers, OVHcloud, GitHub and PostHog, which receive your IP address.
@@ -27,18 +27,6 @@ TurboFold works on your Mac. Its developer cannot see your files, their names or
 
 **Updates.** Shortly after launch and then once a day, TurboFold asks GitHub whether a new version exists. GitHub receives your IP address and the version of TurboFold you use. You can turn off the daily check in Settings → General → Updates. The legal basis is the legitimate interest in keeping the app secure and up to date.
 
-**Usage statistics.** They help us understand which features are used and what to improve. Versions up to 1.0 (build 224) send none, and neither does the App Store edition. In the versions that include them, they are on by default.
-
-- **When they are sent.** Once at first launch, then one summary for each day you use the app.
-- **What they contain.** The version of TurboFold and of macOS, and the language of the app. The summary also has how many times you used certain features (search, preview, FTP, cloud, ZIP, cart, disk map, disk space analysis, sync, TurboShot, guide, pane layouts and groupings), how many errors occurred by category, and how long you have been using the app, in ranges (for example 8-30 days).
-- **What they never contain.** Names of files, folders or disks, paths, search text, server addresses, accounts, the name of the Mac or of the user, serial number, error text, captures.
-- **Why they are anonymous.** Each message has a different random identifier: two messages from the same Mac cannot be linked to each other.
-- **Who receives them.** PostHog, which processes them on behalf of the controller on servers in Frankfurt, Germany. Like any online service, it receives the IP address while the message is being sent; TurboFold asks it not to derive your location from it.
-- **For how long.** For as long as they are useful to compare versions of the app.
-- **How to turn them off.** In Settings → General → Privacy, turn off “Anonymous usage statistics”. From then on nothing is sent, and data waiting to be sent is deleted from the Mac.
-
-The legal basis is the legitimate interest in improving the app. Turning the statistics off is how you object to this processing, with no need to explain why.
-
 **TurboShot.** It is off until you turn it on, and no capture starts by itself. Images, videos and recognised text stay on your Mac: text recognition happens there too. Captures are kept in the Pictures/TurboFold folder, or in the one you choose. Original images, marks and recognised text are kept in a folder of the app on the Mac. If you put a capture in iCloud, on an FTP site or in another app, the rules of that service apply.
 
 **macOS permissions.** TurboFold asks for them only for the features you use. Screen Recording lets TurboShot capture. The microphone and camera are used only for videos in which you turn them on. Accessibility is needed to move and arrange windows, to recognise the parts of a window to capture and to scroll pages automatically. You can remove them at any time in System Settings.
@@ -50,6 +38,19 @@ The legal basis is the legitimate interest in improving the app. Turning the sta
 **Servers and local network.** When you connect to an FTP or SFTP server, a NAS or a network drive, data travels between your Mac and that server. Plain FTP is not encrypted: use FTPS or SFTP if you can.
 
 **Local memory.** TurboFold remembers on your Mac the folders you open most often, to suggest them in search. This list never leaves the Mac.
+
+## Anonymous usage statistics
+The app downloaded from turbofold.com collects anonymous usage statistics with the PostHog service. They help us understand which features are used and what to improve. They are on by default. The App Store edition and versions up to 1.0 (build 224) send none.
+
+- **When they are sent.** One message at first launch. Then a single summary for each day you use the features we count, sent once the day is over.
+- **What they contain.** The TurboFold version, the macOS version and the language of the app. The summary adds how many times you used certain features (search, preview, FTP, cloud, ZIP, cart, disk map, disk space analysis, sync, TurboShot, help, pane layouts and grouping), how many errors occurred by category and how long you have been using the app, in ranges (for example 8-30 days).
+- **What they never contain.** Names of files, folders or disks, paths, search text, server addresses, accounts, the name of the Mac or of the user, serial number, error text, captures.
+- **Why they are anonymous.** We create no profile and give your Mac no fixed code: each message has a different random identifier, so two messages from the same Mac cannot be linked to each other.
+- **Who receives them.** PostHog, which processes them on behalf of the controller on servers in Frankfurt, Germany. Like any online service, it receives the IP address while the message is being sent; TurboFold asks it not to derive your location from it.
+- **For how long.** For as long as it is useful to compare versions of the app.
+- **How to turn them off.** In Settings → General → Privacy, turn off “Anonymous usage statistics”. From then on nothing is sent, and data waiting to be sent is deleted from the Mac.
+
+The legal basis is the legitimate interest in improving the app. Turning the statistics off is how you object to this processing, with no need to explain why.
 
 ## Google Drive
 Connecting Google Drive is optional and only happens if you turn it on.
