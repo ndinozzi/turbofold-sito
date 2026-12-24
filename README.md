@@ -3,7 +3,8 @@
 Sorgenti di [turbofold.com](https://turbofold.com), il sito del file manager TurboFold per Mac.
 
 - `sorgenti/home.dc.html`: la pagina, così come esce da Design. In cima allo script ci sono gli indirizzi e l'interruttore `MOSTRA_SOSTEGNO`.
-- `sorgenti/lingue/`: i testi in 40 lingue. Ogni lingua ha le stesse righe, nello stesso ordine.
+- `sorgenti/turboshot.dc.html`: la pagina di TurboShot, in italiano e in inglese.
+- `sorgenti/lingue/`: i testi in 40 lingue, con le righe nello stesso ordine. Italiano e inglese sono sempre completi; nelle altre lingue le righe in fondo possono mancare e al loro posto compare l'inglese.
 - `sorgenti/documenti/`: privacy, condizioni d'uso e note legali, in italiano e in inglese. Nome, email e data stanno in `titolare.json`.
 - `sorgenti/costruisci.mjs`: genera le pagine statiche nella cartella `pubblica/`.
 
