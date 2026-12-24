@@ -3,7 +3,7 @@ const VUOTI = new Set(['meta', 'link', 'img', 'input', 'br', 'hr']);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const cerca = (via, scope) => via.trim().split('.').reduce((o, k) => (o == null ? o : o[k]), scope);
 const riempi = (s, scope) => s.replace(/\{\{(.+?)\}\}/g, (_, v) => { const x = cerca(v, scope); return x == null ? '' : x; });
-const EVENTI = { onClick: 'click', onChange: 'input', onKeyDown: 'keydown' };
+const EVENTI = { onClick: 'click', onChange: 'input', onKeyDown: 'keydown', onPointerDown: 'pointerdown', onPointerMove: 'pointermove', onPointerUp: 'pointerup', onPointerCancel: 'pointercancel' };
 function disegna(nodi, scope, azioni) {
   let out = '';
   for (const n of nodi) {
@@ -38,7 +38,7 @@ function allinea(a, b) {
   });
   x.slice(y.length).forEach((v) => v.remove());
 }
-function avvia(Pagina, modello, radice, lingua) {
+function avvia(Pagina, modello, radice, lingua, coda = '') {
   let azioni = [], attesa = false;
   class Sito extends Pagina {
     setState(u) {
@@ -47,7 +47,7 @@ function avvia(Pagina, modello, radice, lingua) {
     }
     pickLang(c) {
       try { localStorage.setItem('turbofold.lingua', c); } catch (e) {}
-      if (c === lingua) this.setState({ openL: false }); else location.href = '/' + c + '/';
+      if (c === lingua) this.setState({ openL: false }); else location.href = '/' + c + '/' + coda;
     }
   }
   const p = new Sito({ startLang: lingua });
@@ -57,7 +57,7 @@ function avvia(Pagina, modello, radice, lingua) {
     azioni = nuove;
     allinea(radice, t.content);
   };
-  for (const ev of ['click', 'input', 'keydown']) {
+  for (const ev of Object.values(EVENTI)) {
     radice.addEventListener(ev, (e) => {
       const el = e.target.closest && e.target.closest('[data-' + ev + ']');
       if (el) azioni[+el.getAttribute('data-' + ev)](e);

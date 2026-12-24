@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>TurboShot</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+body{margin:0;background:#011638}
+a{color:#0B4FB3}a:hover{color:#011638}
+.ts{container-type:inline-size}
+.ts a:focus-visible,.ts button:focus-visible,.ts-stage:focus-visible{outline:3px solid #FFD84D;outline-offset:3px}
+.tf-dl:hover{background:#6FE0FF!important;color:#011638!important}
+.ts-b:hover{filter:brightness(1.18)}
+.ts-cur,.ts-tasti{visibility:hidden;height:0;overflow:hidden}
+.ts-stage:focus-visible .ts-cur{visibility:visible}
+.ts-stage:focus-visible~.ts-tasti{visibility:visible;height:auto}
+.ts-cur{height:34px}
+@container (max-width:460px){.ts-hdl{display:none!important}}
+</style>
+</helmet>
+<div class="ts" lang="{{ lang }}" style="background: #F1F6FB; color: #011638; font-family: Manrope, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+<header style="background: #011638; color: #FFFFFF"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: flex; align-items: center; gap: clamp(8px, 2cqw, 28px); min-height: 80px"><a href="{{ homeUrl }}" aria-label="{{ t.home }}" style="display: flex; align-items: center; gap: 12px; min-height: 44px"><svg viewBox="-12 -12 364 310" width="40" height="34" aria-hidden="true" style="flex: none; "><defs><linearGradient id="tfA" gradientUnits="userSpaceOnUse" x1="69" y1="115" x2="248" y2="204"><stop stop-color="#00F3EC"></stop><stop offset=".34" stop-color="#18CBFC"></stop><stop offset=".69" stop-color="#509CFF"></stop><stop offset="1" stop-color="#8989FF"></stop></linearGradient></defs><path fill="#011638" stroke="{{ logoEdge }}" stroke-width="7" d="M0 56C0 25 25 0 56 0H128Q140 0 148 9L165 28Q172 36 183 36H309C326 36 340 50 340 67V248C340 269 323 286 302 286H38C17 286 0 269 0 248Z"></path><path fill="url(#tfA)" d="M56 157L86 115Q91 108 102 108H278L248 151Q243 158 233 158H205L183 272Q180 286 166 286H116L141 158H56Z"></path></svg><svg class="tf-wd" viewBox="8 310 326 48" height="23" role="img" aria-label="TurboFold" style="flex: none; display: block"><g transform="translate(8 310) scale(.73)" fill="#FFFFFF" fill-rule="evenodd"><path d="M0 1H54V15H35V61H18V15H0Z"></path><path d="M53 15H69V40Q69 49 77 49Q87 49 87 38V15H103V61H88V56Q82 62 72 62Q53 62 53 42Z"></path><path d="M112 61V15H127V22Q132 14 146 14V29Q128 27 128 42V61Z"></path><path d="M152 0H168V20Q173 14 182 14C212 14 212 62 182 62Q173 62 167 56V61H152ZM177 27A10 11 0 1 0 177 49A10 11 0 1 0 177 27Z"></path><path d="M234 14A25 24 0 1 1 234 62A25 24 0 1 1 234 14ZM234 27A10 11 0 1 0 234 49A10 11 0 1 0 234 27Z"></path><g transform="translate(207 0)"><path d="M60 61V1H105V14H76V26H102V39H76V61Z"></path><path d="M131 14A25 24 0 1 1 131 62A25 24 0 1 1 131 14ZM131 27A10 11 0 1 0 131 49A10 11 0 1 0 131 27Z"></path><path d="M163 0H179V61H163Z"></path><path d="M220 0H236V61H221V56C217 60 212 62 206 62C193 62 185 52 185 38S194 14 206 14C212 14 217 16 220 20ZM211 27A10 11 0 1 0 211 49A10 11 0 1 0 211 27Z"></path></g></g></svg></a><div style="flex: 1"></div><button type="button" onClick="{{ cambia }}" lang="{{ altraL }}" style="min-height: 44px; padding: 0 14px; border: 1px solid rgba(255,255,255,.34); border-radius: 12px; background: transparent; color: #FFFFFF; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">{{ t.altra }}</button><div class="ts-hdl"><a class="tf-dl" href="{{ dlUrl }}" style="display: inline-flex; align-items: center; justify-content: center; gap: 11px; min-height: 44px; padding: 0 18px; border-radius: 14px; background: #18CBFC; color: #011638; font-size: 15px; font-weight: 800; text-decoration: none"><span>{{ t.dl }}</span></a></div></div></header>
+<main>
+<section style="background: #011638; color: #FFFFFF; padding: clamp(36px, 5cqw, 72px) 0 clamp(64px, 8cqw, 112px)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: flex; flex-direction: column; gap: clamp(32px, 4cqw, 56px)">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 28px 64px; align-items: end"><h1 style="margin: 0; display: flex; flex-direction: column; gap: 18px"><span style="font-size: clamp(20px, 1.9cqw, 26px); font-weight: 800; color: #18CBFC">TurboShot</span><span style="font-size: clamp(42px, 5.6cqw, 80px); font-weight: 800; line-height: 1.03; letter-spacing: -0.04em; text-wrap: balance">{{ t.h }}</span></h1><p style="margin: 0; font-size: clamp(17px, 1.4cqw, 20px); line-height: 1.6; text-wrap: pretty; color: #DCE8F5">{{ t.sub }}</p></div>
+<div id="prova" style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px"><h2 style="margin: 0; font-size: 22px; font-weight: 800">{{ t.prova }}</h2><div role="group" aria-label="{{ t.strum }}" style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{ tools }}" as="x" hint-placeholder-count="3"><button class="ts-b" type="button" onClick="{{ x.pick }}" aria-pressed="{{ x.on }}" style="display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 16px 0 12px; border: 2px solid {{ x.bd }}; border-radius: 12px; background: {{ x.bg }}; color: {{ x.ink }}; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="{{ x.d }}"></path></svg>{{ x.n }}</button></sc-for></div><div style="flex: 1"></div><div style="display: flex; gap: 8px"><button class="ts-b" type="button" onClick="{{ undo }}" aria-disabled="{{ vuota }}" style="min-height: 46px; padding: 0 14px; border: 0; border-radius: 12px; background: transparent; color: {{ undoC }}; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer">{{ t.undo }}</button><button class="ts-b" type="button" onClick="{{ clear }}" aria-disabled="{{ vuota }}" style="min-height: 46px; padding: 0 14px; border: 0; border-radius: 12px; background: transparent; color: {{ undoC }}; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer">{{ t.clear }}</button></div></div>
+<div class="ts-stage" tabindex="0" role="application" aria-label="{{ t.stage }}" aria-describedby="ts-tasti" onPointerDown="{{ giu }}" onPointerMove="{{ muovi }}" onPointerUp="{{ su }}" onPointerCancel="{{ lascia }}" onKeyDown="{{ tasto }}" style="position: relative; overflow: hidden; border-radius: 10px; cursor: crosshair; user-select: none; -webkit-user-select: none; touch-action: {{ tocco }}"><svg viewBox="0 0 900 440" width="900" height="440" aria-hidden="true" style="display: block; width: 100%; height: auto; pointer-events: none"><rect width="900" height="440" fill="#FFFFFF"></rect><rect width="900" height="88" fill="#CFE6F7"></rect><text x="44" y="58" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#011638">{{ il.t }}</text><text x="856" y="58" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="30" font-weight="700" fill="#0B4FB3">KT-4821</text>
+<text x="44" y="176" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="600" fill="#41536F">{{ il.a }}</text><text x="856" y="176" text-anchor="end" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="600" fill="#41536F">{{ il.b }}</text><text x="44" y="248" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="66" font-weight="800" fill="#011638" letter-spacing="-2">14:20</text><text x="856" y="248" text-anchor="end" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="66" font-weight="800" fill="#011638" letter-spacing="-2">14:45</text>
+<path d="M262 226H640" stroke="#8FA6BE" stroke-width="4" stroke-dasharray="3 13" stroke-linecap="round" fill="none"></path><path d="M418 214h66l-12 24h-42zM446 210v-26l24 22z" fill="#509CFF"></path>
+<path d="M44 300H856" stroke="#C5D5E4" stroke-width="2"></path>
+<text x="44" y="352" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="600" fill="#41536F">{{ il.n }}</text><text x="44" y="396" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#011638">Anna Riva</text>
+<text x="360" y="352" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="600" fill="#41536F">{{ il.p }}</text><text x="360" y="396" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#011638">555 0142</text>
+<text x="700" y="352" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="600" fill="#41536F">{{ il.s }}</text><text x="700" y="396" font-family="Manrope, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#011638">12B</text><path d="{{ covers }}" fill="#011638"></path><path d="{{ arrows }}" fill="#E32636"></path></svg><sc-for list="{{ steps }}" as="s" hint-placeholder-count="0"><span aria-hidden="true" style="position: absolute; left: {{ s.x }}; top: {{ s.y }}; width: 6cqw; height: 6cqw; max-width: 64px; max-height: 64px; min-width: 30px; min-height: 30px; margin: 0; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; box-sizing: border-box; border: 3px solid #FFFFFF; border-radius: 50%; background: #E32636; color: #FFFFFF; font-size: clamp(15px, 2.6cqw, 28px); font-weight: 800; pointer-events: none">{{ s.n }}</span></sc-for><span class="ts-cur" aria-hidden="true" style="position: absolute; left: {{ cx }}; top: {{ cy }}; width: 34px; height: 34px; transform: translate(-50%, -50%); box-sizing: border-box; border: 3px solid #E32636; border-radius: 50%; box-shadow: 0 0 0 2px #FFFFFF, inset 0 0 0 2px #FFFFFF; pointer-events: none"></span></div>
+<p aria-live="polite" style="margin: 0; min-height: 28px; font-size: 17px; line-height: 1.6; font-weight: 600">{{ hint }}</p>
+<p class="ts-tasti" id="ts-tasti" style="margin: 0; font-size: 15px; line-height: 1.6; color: #B4C6DC">{{ t.tasti }}</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #B4C6DC">{{ t.nota }}</p>
+</div></div></section>
+<section style="padding: clamp(72px, 9cqw, 132px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px)"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance; max-width: 16em; padding-bottom: clamp(32px, 4cqw, 56px)">{{ t.capT }}</h2><sc-for list="{{ t.cap }}" as="x" hint-placeholder-count="5"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 8px 64px; align-items: baseline; padding: 26px 0; border-top: 1px solid #B9CADB"><h3 style="margin: 0; font-size: clamp(24px, 2.7cqw, 38px); line-height: 1.2; font-weight: 800; letter-spacing: -0.025em">{{ x.0 }}</h3><p style="margin: 0; font-size: clamp(17px, 1.4cqw, 20px); line-height: 1.6; text-wrap: pretty; color: #2C4060">{{ x.1 }}</p></div></sc-for></div></section>
+<section style="background: #18CBFC; padding: clamp(72px, 9cqw, 132px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: flex; flex-direction: column; gap: clamp(36px, 4.5cqw, 60px)"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 28px 64px; align-items: end"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">{{ t.edT }}</h2><p style="margin: 0; font-size: clamp(17px, 1.4cqw, 20px); line-height: 1.6; text-wrap: pretty">{{ t.edB }}</p></div><ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 0 36px"><sc-for list="{{ t.ed }}" as="x" hint-placeholder-count="20"><li style="display: flex; flex-direction: column; gap: 2px; padding: 15px 0; border-top: 2px solid #011638"><span style="font-size: 20px; line-height: 1.3; font-weight: 800">{{ x.0 }}</span><span style="font-size: 16px; line-height: 1.5; font-weight: 600">{{ x.1 }}</span></li></sc-for></ul></div></section>
+<section style="background: #FFD84D; padding: clamp(48px, 5cqw, 76px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 28px 64px; align-items: end; align-items: center"><div style="display: flex; flex-direction: column; gap: 22px"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance; font-size: clamp(30px, 3.6cqw, 50px)">{{ t.priT }}</h2><span aria-hidden="true" style="display: block; width: min(320px, 80%); height: 34px; border-radius: 4px; background: #011638"></span></div><p style="margin: 0; font-size: clamp(17px, 1.4cqw, 20px); line-height: 1.6; text-wrap: pretty; font-weight: 600">{{ t.priB }}</p></div></section>
+<section style="padding: clamp(72px, 9cqw, 132px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 28px 64px; align-items: end; align-items: center"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">{{ t.ocrT }}</h2><p style="margin: 0; font-size: clamp(17px, 1.4cqw, 20px); line-height: 1.6; text-wrap: pretty; color: #2C4060">{{ t.ocrB }}</p></div></section>
+<section style="background: #CFE6F7; padding: clamp(72px, 9cqw, 132px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 36px 80px"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">{{ t.vidT }}</h2><ul style="list-style: none; margin: 0; padding: 0"><sc-for list="{{ t.vid }}" as="x" hint-placeholder-count="4"><li style="padding: 22px 0; border-top: 1px solid #8FB4CF; font-size: clamp(19px, 1.8cqw, 24px); line-height: 1.5; font-weight: 600; text-wrap: pretty">{{ x }}</li></sc-for></ul></div></section>
+<section style="padding: clamp(72px, 9cqw, 132px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 28px 64px; align-items: end; align-items: center"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">{{ t.expT }}</h2><p style="margin: 0; font-size: clamp(17px, 1.4cqw, 20px); line-height: 1.6; text-wrap: pretty; color: #2C4060">{{ t.expB }}</p></div></section>
+<section style="background: #011638; color: #FFFFFF; padding: clamp(72px, 9cqw, 132px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: flex; flex-direction: column; gap: clamp(40px, 5cqw, 64px)"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">{{ t.keyT }}</h2><div><sc-for list="{{ t.keys }}" as="x" hint-placeholder-count="3"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; padding: 24px 0; border-top: 1px solid rgba(255,255,255,.18)"><span dir="ltr" style="display: flex; gap: 8px"><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: clamp(44px, 4.6cqw, 62px); height: clamp(44px, 4.6cqw, 62px); padding: 0 8px; box-sizing: border-box; border-radius: 12px; background: #FFFFFF; box-shadow: inset 0 -5px 0 #D3E0EC; color: #011638; font-family: -apple-system, BlinkMacSystemFont, Menlo, sans-serif; font-size: clamp(20px, 2.1cqw, 27px); font-weight: 600">⌃</kbd><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: clamp(44px, 4.6cqw, 62px); height: clamp(44px, 4.6cqw, 62px); padding: 0 8px; box-sizing: border-box; border-radius: 12px; background: #FFFFFF; box-shadow: inset 0 -5px 0 #D3E0EC; color: #011638; font-family: -apple-system, BlinkMacSystemFont, Menlo, sans-serif; font-size: clamp(20px, 2.1cqw, 27px); font-weight: 600">⇧</kbd><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: clamp(44px, 4.6cqw, 62px); height: clamp(44px, 4.6cqw, 62px); padding: 0 8px; box-sizing: border-box; border-radius: 12px; background: #FFFFFF; box-shadow: inset 0 -5px 0 #D3E0EC; color: #011638; font-family: -apple-system, BlinkMacSystemFont, Menlo, sans-serif; font-size: clamp(20px, 2.1cqw, 27px); font-weight: 600">⌘</kbd><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: clamp(44px, 4.6cqw, 62px); height: clamp(44px, 4.6cqw, 62px); padding: 0 8px; box-sizing: border-box; border-radius: 12px; background: #FFFFFF; box-shadow: inset 0 -5px 0 #D3E0EC; color: #011638; font-family: -apple-system, BlinkMacSystemFont, Menlo, sans-serif; font-size: clamp(20px, 2.1cqw, 27px); font-weight: 600">{{ x.0 }}</kbd></span><span style="font-size: clamp(20px, 2.2cqw, 30px); font-weight: 800">{{ x.1 }}</span></div></sc-for></div><p style="margin: 0; font-size: clamp(17px, 1.4cqw, 20px); line-height: 1.6; text-wrap: pretty; max-width: 44em; color: #C9D8EA">{{ t.keyB }}</p></div></section>
+<section style="padding: clamp(72px, 9cqw, 132px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: flex; flex-direction: column; gap: clamp(36px, 4.5cqw, 60px)"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance">{{ t.onT }}</h2><ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 32px 40px"><sc-for list="{{ passi }}" as="x" hint-placeholder-count="3"><li style="display: flex; flex-direction: column; gap: 14px; padding-top: 20px; border-top: 3px solid #011638"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 20px; font-weight: 700; color: #0B4FB3">{{ x.n }}</span><span style="font-size: 22px; line-height: 1.4; font-weight: 700; text-wrap: pretty">{{ x.s }}</span></li></sc-for></ol><div style="display: flex; flex-direction: column; gap: 6px; max-width: 48em"><sc-for list="{{ t.onN }}" as="x" hint-placeholder-count="3"><p style="margin: 0; font-size: 17px; line-height: 1.6; color: #41536F">{{ x }}</p></sc-for></div></div></section>
+<section style="background: #011638; color: #FFFFFF; padding: clamp(64px, 7cqw, 104px) 0"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 64px"><h2 style="margin: 0; font-size: clamp(34px, 4.6cqw, 64px); font-weight: 800; line-height: 1.06; letter-spacing: -0.035em; text-wrap: balance; flex: 1 1 420px">{{ t.endT }}</h2><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px"><a class="tf-dl" href="{{ dlUrl }}" style="display: inline-flex; align-items: center; justify-content: center; gap: 11px; min-height: 60px; padding: 0 30px; border-radius: 14px; background: #18CBFC; color: #011638; font-size: 19px; font-weight: 800; text-decoration: none"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 4v11"></path><path d="M7 10.5l5 5 5-5"></path><path d="M5 20h14"></path></svg><span>{{ t.dl }}</span></a><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #B4C6DC">{{ t.endB }}</p></div></div></section>
+</main>
+<footer style="background: #011638; color: #B4C6DC; padding: 0 0 48px"><div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4cqw, 48px)"><div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.18); font-size: 14px; line-height: 1.7"><nav style="display: flex; flex-wrap: wrap; gap: 4px 28px"><a href="{{ homeUrl }}" style="display: inline-flex; align-items: center; min-height: 44px; color: #DCE8F5; font-size: 16px; text-decoration: none">TurboFold</a><a href="{{ priUrl }}" style="display: inline-flex; align-items: center; min-height: 44px; color: #DCE8F5; font-size: 16px; text-decoration: none">{{ t.pri }}</a><a href="{{ assUrl }}" style="display: inline-flex; align-items: center; min-height: 44px; color: #DCE8F5; font-size: 16px; text-decoration: none">{{ t.ass }}</a></nav><p style="margin: 0">© 2026 Nicola Di Nozzi. {{ t.dir }}</p><p style="margin: 0">{{ t.legal }}</p></div></div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"startLang":{"editor":"enum","default":"auto","options":["auto","it","en"]},"$preview":{"width":1440,"height":6860}}'>
+const DOWNLOAD_URL = 'https://turbofold.com/scarica';
+const SITO = 'https://turbofold.com';
+const TESTI = {
+ "it": {
+  "home": "Torna a TurboFold",
+  "altra": "English",
+  "dl": "Scarica",
+  "h": "Cattura lo schermo. Poi spiegalo con un segno.",
+  "sub": "Fotografi un'area, una finestra o tutto lo schermo. Aggiungi frecce e passi numerati, copri ciò che non va mostrato. TurboShot è dentro TurboFold ed è gratuito.",
+  "prova": "Provalo qui",
+  "strum": "Strumenti di prova",
+  "undo": "Annulla",
+  "clear": "Ricomincia",
+  "stage": "Immagine di prova da annotare",
+  "tasti": "Da tastiera: le frecce spostano il mirino, con Maiuscole vanno più veloci. Invio mette il segno; per freccia e copertura, Invio una volta per iniziare e una per finire. Esc annulla.",
+  "nota": "È un'immagine di esempio, disegnata per provare i gesti. L'editor vero ha venti strumenti.",
+  "capT": "Un tasto, e prendi quello che ti serve.",
+  "cap": [
+   [
+    "Area, finestra o schermo",
+    "Lo strumento è uno solo: trascini per scegliere un'area, oppure fai clic sulla finestra o sullo schermo che si illumina."
+   ],
+   [
+    "Finestre intere",
+    "Anche quando un'altra finestra le copre in parte."
+   ],
+   [
+    "Preciso al pixel",
+    "Una lente ingrandisce il punto sotto il mouse e mostra le misure."
+   ],
+   [
+    "Con il tuo tempo",
+    "Un ritardo fino a 10 secondi ti lascia aprire un menu. Se ti serve la stessa inquadratura, ripeti l'ultima area."
+   ],
+   [
+    "Pagine lunghe",
+    "Fai scorrere la pagina a mano, o lasciala scorrere da sola: TurboShot unisce tutto in un'immagine."
+   ]
+  ],
+  "edT": "L'editor si apre appena hai catturato.",
+  "edB": "I segni restano modificabili anche dopo, e l'immagine originale è sempre conservata.",
+  "ed": [
+   [
+    "Freccia",
+    "dritta o curva"
+   ],
+   [
+    "Testo",
+    "anche con stili misti"
+   ],
+   [
+    "Fumetto",
+    "in sei forme"
+   ],
+   [
+    "Forme",
+    "dai rettangoli agli esagoni"
+   ],
+   [
+    "Linea",
+    "dritta o curva"
+   ],
+   [
+    "Evidenzia",
+    "come un evidenziatore"
+   ],
+   [
+    "Spotlight",
+    "scurisce tutto il resto"
+   ],
+   [
+    "Lente",
+    "ingrandisce un dettaglio"
+   ],
+   [
+    "Sfoca",
+    "sfocatura, quadretti o copertura piena"
+   ],
+   [
+    "Penna",
+    "a mano libera"
+   ],
+   [
+    "Gomma",
+    "tonda o quadrata"
+   ],
+   [
+    "Passo",
+    "numeri che avanzano da soli"
+   ],
+   [
+    "Timbro",
+    "oltre 280 simboli"
+   ],
+   [
+    "Ritaglia",
+    "anche a cerchio o a stella"
+   ],
+   [
+    "Ritaglia via",
+    "toglie una striscia e riunisce il resto"
+   ],
+   [
+    "Selezione",
+    "con la bacchetta magica"
+   ],
+   [
+    "Riempi",
+    "un'area di colore in un clic"
+   ],
+   [
+    "Effetti",
+    "ombra, cornice, bordi strappati, prospettiva"
+   ],
+   [
+    "Semplifica il testo",
+    "le scritte diventano barre grigie"
+   ],
+   [
+    "Favoriti",
+    "i tuoi stili sempre a portata"
+   ]
+  ],
+  "priT": "Devi nascondere un dato? Coprilo.",
+  "priB": "Per password, numeri di telefono e dati personali usa la copertura piena. Una sfocatura è bella da vedere, ma può lasciare intuire quello che c'è sotto.",
+  "ocrT": "Il testo in un'immagine torna a essere testo.",
+  "ocrB": "Copialo da una cattura o direttamente da un'area dello schermo. E quando cerchi una vecchia cattura, scrivi una parola che c'era dentro. Il riconoscimento avviene sul tuo Mac.",
+  "vidT": "Quando un'immagine non basta, registra.",
+  "vid": [
+   "Un'area, una finestra o tutto lo schermo.",
+   "Audio del Mac, microfono e videocamera: accendi solo quelli che vuoi.",
+   "Metti in pausa mentre registri, poi tagli i pezzi di troppo.",
+   "Riguardi il video da 0,25× a 2× e lo esporti anche come GIF animata."
+  ],
+  "expT": "E poi la porti dove serve.",
+  "expB": "Esporta in PNG, JPEG, HEIC o PDF. Oppure trascina la miniatura in un'altra app, in una cartella o su un sito FTP.",
+  "keyT": "Tre tasti da ricordare.",
+  "keys": [
+   [
+    "2",
+    "Cattura"
+   ],
+   [
+    "R",
+    "Registra un video"
+   ],
+   [
+    "P",
+    "Apri la finestra TurboShot"
+   ]
+  ],
+  "keyB": "Li cambi quando vuoi. Anche la cattura a scorrimento e la copia del testo possono avere un tasto: lo scegli tu.",
+  "onT": "Si accende una volta sola.",
+  "on": [
+   "Apri TurboFold Utility e scegli TurboShot.",
+   "Accendi l'interruttore «Attiva».",
+   "Alla prima cattura, consenti «Registrazione schermo» nelle Impostazioni di Sistema."
+  ],
+  "onN": [
+   "Finché è spento non aggiunge nessun tasto rapido.",
+   "Nessuna cattura parte da sola: decidi sempre tu quando.",
+   "Microfono e videocamera servono solo per i video in cui li accendi. Il permesso Accessibilità serve per far scorrere le pagine da sole."
+  ],
+  "endT": "TurboShot arriva con TurboFold.",
+  "endB": "Gratuito · macOS 27 · Mac con chip Apple",
+  "pri": "Privacy",
+  "ass": "Assistenza",
+  "dir": "Tutti i diritti riservati.",
+  "legal": "Mac e macOS sono marchi di Apple. TurboFold non è affiliato ad Apple.",
+  "tool": [
+   "Freccia",
+   "Passo",
+   "Copertura"
+  ],
+  "hint": [
+   "Trascina sull'immagine per disegnare una freccia.",
+   "Tocca l'immagine: ogni passo prende il numero successivo.",
+   "Trascina sul numero di telefono per coprirlo."
+  ],
+  "fatto": [
+   "Freccia aggiunta",
+   "Passo aggiunto",
+   "Copertura aggiunta"
+  ],
+  "inizio": "Punto iniziale scelto. Sposta il mirino e premi Invio.",
+  "tolto": "Ultimo segno annullato",
+  "vuoto": "Immagine pulita"
+ },
+ "en": {
+  "home": "Back to TurboFold",
+  "altra": "Italiano",
+  "dl": "Download",
+  "h": "Capture your screen. Then make your point.",
+  "sub": "Grab an area, a window or the entire screen. Add arrows and numbered steps, and cover whatever shouldn't be seen. TurboShot is inside TurboFold, and it's free.",
+  "prova": "Try it here",
+  "strum": "Demo tools",
+  "undo": "Undo",
+  "clear": "Start over",
+  "stage": "Sample image to annotate",
+  "tasti": "With the keyboard: arrow keys move the crosshair, and Shift makes them faster. Return places the mark; for the arrow and the cover, press Return once to start and once to finish. Esc cancels.",
+  "nota": "This is a sample image, drawn so you can try the gestures. The real editor has twenty tools.",
+  "capT": "One shortcut, and you've got what you need.",
+  "cap": [
+   [
+    "Area, window or screen",
+    "It's a single tool: drag to choose an area, or click the window or screen that lights up."
+   ],
+   [
+    "Whole windows",
+    "Even when another window partly covers them."
+   ],
+   [
+    "Pixel-precise",
+    "A magnifier enlarges the point under the pointer and shows the measurements."
+   ],
+   [
+    "In your own time",
+    "A delay of up to 10 seconds lets you open a menu first. Need the same framing again? Repeat the last area."
+   ],
+   [
+    "Long pages",
+    "Scroll the page yourself, or let it scroll on its own: TurboShot joins everything into one image."
+   ]
+  ],
+  "edT": "The editor opens as soon as you capture.",
+  "edB": "Your marks stay editable afterwards, and the original image is always kept.",
+  "ed": [
+   [
+    "Arrow",
+    "straight or curved"
+   ],
+   [
+    "Text",
+    "even with mixed styles"
+   ],
+   [
+    "Callout",
+    "in six shapes"
+   ],
+   [
+    "Shapes",
+    "from rectangles to hexagons"
+   ],
+   [
+    "Line",
+    "straight or curved"
+   ],
+   [
+    "Highlight",
+    "like a marker pen"
+   ],
+   [
+    "Spotlight",
+    "dims everything else"
+   ],
+   [
+    "Magnify",
+    "enlarges a detail"
+   ],
+   [
+    "Blur",
+    "blur, pixels or a solid cover"
+   ],
+   [
+    "Pen",
+    "freehand"
+   ],
+   [
+    "Eraser",
+    "round or square"
+   ],
+   [
+    "Step",
+    "numbers that count up on their own"
+   ],
+   [
+    "Stamp",
+    "over 280 symbols"
+   ],
+   [
+    "Crop",
+    "even to a circle or a star"
+   ],
+   [
+    "Cut Out",
+    "removes a strip and joins the rest"
+   ],
+   [
+    "Selection",
+    "with the magic wand"
+   ],
+   [
+    "Fill",
+    "one click colors an area"
+   ],
+   [
+    "Effects",
+    "shadow, border, torn edges, perspective"
+   ],
+   [
+    "Simplify Text",
+    "words become gray bars"
+   ],
+   [
+    "Favorites",
+    "your styles, always at hand"
+   ]
+  ],
+  "priT": "Something to hide? Cover it.",
+  "priB": "For passwords, phone numbers and personal details, use the solid cover. A blur looks nice, but it can leave clues about what's underneath.",
+  "ocrT": "Text in an image becomes text again.",
+  "ocrB": "Copy it from a capture or straight from an area of the screen. And when you're looking for an old capture, type a word that was in it. Recognition happens on your Mac.",
+  "vidT": "When an image isn't enough, record.",
+  "vid": [
+   "An area, a window or the entire screen.",
+   "Mac audio, microphone and camera: turn on only the ones you want.",
+   "Pause while you record, then cut the parts you don't need.",
+   "Play the video back from 0.25× to 2×, and export it as an animated GIF too."
+  ],
+  "expT": "Then take it where you need it.",
+  "expB": "Export to PNG, JPEG, HEIC or PDF. Or drag the thumbnail into another app, a folder or an FTP site.",
+  "keyT": "Three shortcuts to remember.",
+  "keys": [
+   [
+    "2",
+    "Capture"
+   ],
+   [
+    "R",
+    "Record a video"
+   ],
+   [
+    "P",
+    "Open the TurboShot window"
+   ]
+  ],
+  "keyB": "Change them whenever you like. Scrolling capture and text copy can have a shortcut too: you choose it.",
+  "onT": "You turn it on just once.",
+  "on": [
+   "Open TurboFold Utility and choose TurboShot.",
+   "Turn on the “Active” switch.",
+   "At your first capture, allow Screen Recording in System Settings."
+  ],
+  "onN": [
+   "While it's off, it adds no shortcuts at all.",
+   "No capture ever starts by itself: you always decide when.",
+   "The microphone and camera are used only in videos where you turn them on. The Accessibility permission is needed to scroll pages automatically."
+  ],
+  "endT": "TurboShot comes with TurboFold.",
+  "endB": "Free · macOS 27 · Mac with Apple silicon",
+  "pri": "Privacy",
+  "ass": "Support",
+  "dir": "All rights reserved.",
+  "legal": "Mac and macOS are trademarks of Apple. TurboFold is not affiliated with Apple.",
+  "tool": [
+   "Arrow",
+   "Step",
+   "Redact"
+  ],
+  "hint": [
+   "Drag across the image to draw an arrow.",
+   "Tap the image: each step takes the next number.",
+   "Drag over the phone number to cover it."
+  ],
+  "fatto": [
+   "Arrow added",
+   "Step added",
+   "Cover added"
+  ],
+  "inizio": "Starting point set. Move the crosshair and press Return.",
+  "tolto": "Last mark undone",
+  "vuoto": "Image cleared"
+ }
+};
+const IMMAGINE = {"it": {"t": "Il tuo biglietto", "a": "Porto Nord", "b": "Isola Grande", "n": "Passeggero", "p": "Telefono", "s": "Posto", "c1": "Arriva 10", "c2": "minuti prima", "alt": "Esempio di immagine annotata: un biglietto con una freccia, due passi numerati, un fumetto e il telefono coperto"}, "en": {"t": "Your ticket", "a": "North Harbour", "b": "Great Island", "n": "Passenger", "p": "Phone", "s": "Seat", "c1": "Be there 10", "c2": "minutes early", "alt": "Example of an annotated image: a ticket with an arrow, two numbered steps, a callout and the phone number covered"}};
+const ICONE = ['M5 19L19 5M9 5h10v10', 'M12 3.500a8.500 8.500 0 1 0 0 17a8.500 8.500 0 1 0 0-17M10.500 9.500L12.500 8v8', 'M4 8h16v8H4zM7 8v8M10 8v8M13 8v8M16 8v8'];
+const LARGO = 900, ALTO = 440;
+/* Freccia piena che si assottiglia verso la coda */
+function freccia(a, b) {
+  const g = Math.atan2(b.y - a.y, b.x - a.x), l = Math.hypot(b.x - a.x, b.y - a.y), w = 13, h = Math.min(w * 3.1, l * 0.6), c = Math.cos(g), s = Math.sin(g);
+  return 'M' + [[0, -w * 0.18], [l - h, -w * 0.5], [l - h * 1.12, -w * 1.35], [l, 0], [l - h * 1.12, w * 1.35], [l - h, w * 0.5], [0, w * 0.18]]
+    .map(([x, y]) => (a.x + x * c - y * s).toFixed(1) + ' ' + (a.y + x * s + y * c).toFixed(1)).join('L') + 'Z';
+}
+const coperta = (a, b) => 'M' + Math.min(a.x, b.x).toFixed(1) + ' ' + Math.min(a.y, b.y).toFixed(1) + 'h' + Math.abs(a.x - b.x).toFixed(1) + 'v' + Math.abs(a.y - b.y).toFixed(1) + 'H' + Math.min(a.x, b.x).toFixed(1) + 'z';
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { lang: null, tool: 1, segni: [], da: null, a: null, tastiera: false, cx: 450, cy: 220, msg: '' };
+  }
+  lingua() {
+    if (this.state.lang) return this.state.lang;
+    const s = this.props.startLang;
+    if (s === 'it' || s === 'en') return s;
+    return ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').toLowerCase().startsWith('it') ? 'it' : 'en';
+  }
+  pickLang(c) { this.setState({ lang: c, msg: '' }); }
+  punto(e) {
+    const el = e.target.closest('.ts-stage') || e.currentTarget, r = el.getBoundingClientRect();
+    const lim = (v, m) => Math.max(0, Math.min(m, v));
+    return { x: lim((e.clientX - r.left) / r.width * LARGO, LARGO), y: lim((e.clientY - r.top) / r.height * ALTO, ALTO) };
+  }
+  aggiungi(da, a) {
+    const { tool, segni } = this.state, t = TESTI[this.lingua()];
+    if (tool !== 1 && Math.hypot(a.x - da.x, a.y - da.y) < 14) return this.setState({ da: null, a: null, msg: '' });
+    this.setState({ segni: [...segni, { tool, da, a }], da: null, a: null, msg: t.fatto[tool] });
+  }
+  giu(e) {
+    if (e.button) return;
+    const p = this.punto(e);
+    if (this.state.tool === 1) return this.setState({ da: p, a: p, tastiera: false });
+    try { e.target.closest('.ts-stage').setPointerCapture(e.pointerId); } catch (x) {}
+    this.setState({ da: p, a: p, tastiera: false, msg: '' });
+  }
+  muovi(e) { if (this.state.da && !this.state.tastiera && this.state.tool !== 1) this.setState({ a: this.punto(e) }); }
+  su(e) { if (this.state.da && !this.state.tastiera) { const p = this.punto(e); this.aggiungi(this.state.tool === 1 ? p : this.state.da, p); } }
+  tasto(e) {
+    const passo = e.shiftKey ? 60 : 15, d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key], { cx, cy, tool, da } = this.state;
+    if (d) {
+      e.preventDefault();
+      const x = Math.max(0, Math.min(LARGO, cx + d[0] * passo)), y = Math.max(0, Math.min(ALTO, cy + d[1] * passo));
+      return this.setState({ cx: x, cy: y, ...(da ? { a: { x, y } } : {}) });
+    }
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      const p = { x: cx, y: cy };
+      if (tool === 1 || da) return this.aggiungi(da || p, p);
+      return this.setState({ da: p, a: p, tastiera: true, msg: TESTI[this.lingua()].inizio });
+    }
+    if (e.key === 'Escape' && da) this.setState({ da: null, a: null, msg: '' });
+  }
+  renderVals() {
+    const l = this.lingua(), t = TESTI[l], s = this.state, it = l === 'it';
+    const tutti = s.da && s.tool !== 1 ? [...s.segni, { tool: s.tool, da: s.da, a: s.a }] : s.segni;
+    const vuota = !s.segni.length;
+    let n = 0;
+    return {
+      t, lang: l, il: IMMAGINE[l], altraL: it ? 'en' : 'it', cambia: () => this.pickLang(it ? 'en' : 'it'), logoEdge: 'rgba(255,255,255,.22)',
+      dlUrl: DOWNLOAD_URL, homeUrl: SITO + '/' + l + '/', priUrl: SITO + '/' + l + '/privacy/', assUrl: SITO + (it ? '/it/assistenza/' : '/en/support/'),
+      tools: t.tool.map((x, i) => ({ n: x, d: ICONE[i], on: i === s.tool, bd: i === s.tool ? '#18CBFC' : 'rgba(255,255,255,.34)', bg: i === s.tool ? '#18CBFC' : 'transparent', ink: i === s.tool ? '#011638' : '#FFFFFF', pick: () => this.setState({ tool: i, da: null, a: null, msg: '' }) })),
+      covers: tutti.filter((m) => m.tool === 2).map((m) => coperta(m.da, m.a)).join(''),
+      arrows: tutti.filter((m) => m.tool === 0).map((m) => freccia(m.da, m.a)).join(''),
+      steps: tutti.filter((m) => m.tool === 1).map((m) => ({ n: ++n, x: (m.a.x / LARGO * 100).toFixed(2) + '%', y: (m.a.y / ALTO * 100).toFixed(2) + '%' })),
+      cx: (s.cx / LARGO * 100).toFixed(2) + '%', cy: (s.cy / ALTO * 100).toFixed(2) + '%', tocco: s.tool === 1 ? 'manipulation' : 'none',
+      hint: s.msg || t.hint[s.tool], vuota, undoC: vuota ? '#8FA3BD' : '#FFFFFF',
+      undo: () => { if (!vuota) this.setState({ segni: s.segni.slice(0, -1), msg: t.tolto }); },
+      clear: () => { if (!vuota) this.setState({ segni: [], da: null, a: null, msg: t.vuoto }); },
+      giu: (e) => this.giu(e), muovi: (e) => this.muovi(e), su: (e) => this.su(e), lascia: () => this.setState({ da: null, a: null }), tasto: (e) => this.tasto(e),
+      passi: t.on.map((x, i) => ({ n: i + 1, s: x }))
+    };
+  }
+}
+</script>
+</body>
+</html>
