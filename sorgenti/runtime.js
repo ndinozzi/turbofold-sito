@@ -38,7 +38,7 @@ function allinea(a, b) {
   });
   x.slice(y.length).forEach((v) => v.remove());
 }
-function avvia(Pagina, modello, radice, lingua, coda = '') {
+function avvia(Pagina, modello, radice, lingua, coda = '', altro = {}) {
   let azioni = [], attesa = false;
   class Sito extends Pagina {
     setState(u) {
@@ -50,7 +50,7 @@ function avvia(Pagina, modello, radice, lingua, coda = '') {
       if (c === lingua) this.setState({ openL: false }); else location.href = '/' + c + '/' + coda;
     }
   }
-  const p = new Sito({ startLang: lingua });
+  const p = new Sito({ startLang: lingua, ...altro });
   const mostra = () => {
     const nuove = [], t = document.createElement('template');
     t.innerHTML = disegna(modello, p.renderVals(), nuove);
