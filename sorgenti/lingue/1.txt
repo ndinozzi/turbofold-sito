@@ -60,38 +60,15 @@ Google Drive, Dropbox, Amazon S3
 Sfoglia, copia e sposta i tuoi file nel cloud da un pannello. TurboFold vi accede solo dopo il tuo consenso e solo per fare ciò che gli chiedi.
 Assistenza
 È una demo che funziona: apri le cartelle, seleziona un file, premi Copia.
-File sparsi? Mettili nel carrello.
-Raccogli file e cartelle da posti diversi, poi copiali o spostali tutti insieme. Puoi tenere più carrelli, ognuno con il suo nome.
 Passa ai risultati trovati nelle sottocartelle
 TurboShot. Cattura lo schermo, poi spiegalo.
 Prendi un'area, una finestra intera o tutto lo schermo. Poi aggiungi frecce, testo e passi numerati: restano modificabili e l'originale si conserva.
-Una pagina più lunga dello schermo diventa un'immagine sola.
-Copi il testo che vedi in un'immagine. Il riconoscimento avviene sul Mac.
-Registri un video, tagli i pezzi di troppo e, se serve, ne fai una GIF.
-Trascini la cattura in un'altra app, in una cartella o su un sito FTP.
 Scopri TurboShot
 È dentro TurboFold, gratuito come tutto il resto. Lo attivi in TurboFold Utility.
-Uno ZIP si apre come una cartella.
-Doppio clic e sei dentro, senza decomprimere nulla. Crei, rinomini, elimini e trascini file come in qualsiasi altra cartella.
-A ogni modifica TurboFold scrive uno ZIP nuovo, lo controlla e solo allora sostituisce il vecchio.
-⌘Z rimette la versione di prima, finché l'app resta aperta.
-Gli ZIP firmati, bloccati o dentro un altro ZIP si possono solo leggere.
-Tre comodità per tutto il Mac.
-TurboFold Utility funziona anche mentre usi un'altra app. Accendi solo quello che ti serve.
-Apri un'app con un tasto
-Dai una scorciatoia alle app che usi di più. TurboFold le apre, o le porta in primo piano se sono già aperte.
-Muovi le finestre senza cliccare
-Tieni premuti i tasti che hai scelto e muovi il mouse: la finestra sotto il puntatore si sposta o cambia misura.
-Rimetti tutto al suo posto
-Salva fino a due disposizioni delle finestre, anche su più monitor, e ripristinale con un tasto.
-Per spostare e disporre le finestre serve il permesso Accessibilità di macOS.
-E ancora
-Converti immagini e documenti in PDF, anche uniti in un solo file.
-Usa TurboFold al posto del Finder quando un'altra app apre una cartella.
-Salva una sincronizzazione tra Mac e sito FTP e riaprila già pronta.
-Ritrova le stesse impostazioni su tutti i tuoi Mac, con iCloud.
-Segui copie e trasferimenti dall'icona nella barra dei menu.
 Se un file esiste già, TurboFold te lo chiede. Quello che sostituisci va nel Cestino; dove il Cestino non c'è, ti avvisa prima.
+Tutto quello che sa fare. E quello che non fa.
+Ogni funzione ha la sua pagina, con i dettagli, i tasti e i limiti.
+Tutte le funzioni
 L'interfaccia dell'app è in italiano e in inglese.
 ## en|English
 Features
@@ -155,38 +132,15 @@ Google Drive, Dropbox, Amazon S3
 Browse, copy and move your cloud files from a pane. TurboFold accesses them only with your consent, and only to do what you ask.
 Support
 This demo works: open the folders, select a file, press Copy.
-Files all over the place? Put them in the cart.
-Collect files and folders from different places, then copy or move them all together. You can keep several carts, each with its own name.
 Jumps to the matches found in subfolders
 TurboShot. Capture your screen, then explain it.
 Grab an area, a whole window or the entire screen. Then add arrows, text and numbered steps: they stay editable, and the original is kept.
-A page longer than your screen becomes a single image.
-Copy the text you see in an image. Recognition happens on your Mac.
-Record a video, cut the parts you don't need and, if it helps, turn it into a GIF.
-Drag the capture into another app, a folder or an FTP site.
 Discover TurboShot
 It's inside TurboFold, free like everything else. You turn it on in TurboFold Utility.
-A ZIP opens like a folder.
-Double-click and you're in, with nothing to extract. Create, rename, delete and drag files as in any other folder.
-For every change, TurboFold writes a new ZIP, checks it, and only then replaces the old one.
-⌘Z brings back the previous version for as long as the app stays open.
-Signed or locked ZIPs, and ZIPs inside another ZIP, are read-only.
-Three handy tools for your whole Mac.
-TurboFold Utility works even while you're using another app. Turn on only what you need.
-Open an app with a shortcut
-Give a shortcut to the apps you use most. TurboFold opens them, or brings them to the front if they're already open.
-Move windows without clicking
-Hold down the keys you've chosen and move the mouse: the window under the pointer moves or changes size.
-Put everything back in place
-Save up to two window layouts, even across several displays, and restore them with a shortcut.
-Moving and arranging windows requires the macOS Accessibility permission.
-And there's more
-Convert images and documents to PDF, even merged into a single file.
-Use TurboFold instead of the Finder when another app opens a folder.
-Save a sync between your Mac and an FTP site, and reopen it ready to go.
-Find the same settings on all your Macs, with iCloud.
-Follow copies and transfers from the menu bar icon.
 If a file already exists, TurboFold asks you. The one you replace goes to the Trash; where there's no Trash, it warns you first.
+Everything it does. And what it doesn't.
+Each feature has its own page, with the details, the shortcuts and the limits.
+All features
 The app's interface is available in English and Italian.
 ## es|Español
 Funciones
