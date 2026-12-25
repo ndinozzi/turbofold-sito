@@ -59,6 +59,7 @@ Tutti i diritti riservati.
 Google Drive, Dropbox, Amazon S3
 Sfoglia, copia e sposta i tuoi file nel cloud da un pannello. TurboFold vi accede solo dopo il tuo consenso e solo per fare ciò che gli chiedi.
 Assistenza
+In arrivo
 È una demo che funziona: apri le cartelle, seleziona un file, premi Copia.
 Passa ai risultati trovati nelle sottocartelle
 TurboShot. Fatti capire al primo sguardo.
@@ -131,6 +132,7 @@ All rights reserved.
 Google Drive, Dropbox, Amazon S3
 Browse, copy and move your cloud files from a pane. TurboFold accesses them only with your consent, and only to do what you ask.
 Support
+Coming soon
 This demo works: open the folders, select a file, press Copy.
 Jumps to the matches found in subfolders
 TurboShot. Get your point across at a glance.
