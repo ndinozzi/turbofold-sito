@@ -34,7 +34,7 @@ With TurboShot, you decide what to capture and record. Before recording other pe
 iCloud, Google Drive, Dropbox, Amazon S3 and the servers you connect to belong to their providers and have their own terms. The author is not responsible for their costs, interruptions or changes.
 
 ## Updates
-TurboFold checks for new versions and offers them to you. The app downloaded from turbofold.com collects anonymous usage statistics with PostHog, which you can turn off: they are described in the [Privacy policy](https://turbofold.com/en/privacy/). Features may change. The author may stop developing or distributing it: you can keep using the copy you have installed, with no guarantee that it will work with future versions of macOS.
+TurboFold checks for new versions and offers them to you. The app downloaded from turbofold.com collects anonymous usage statistics with PostHog, which are always on: they are described in the [Privacy policy](https://turbofold.com/en/privacy/). Features may change. The author may stop developing or distributing it: you can keep using the copy you have installed, with no guarantee that it will work with future versions of macOS.
 
 ## Warranties and liability
 TurboFold is offered free of charge, as is. To the extent permitted by law, the author does not guarantee that it is free of errors or suitable for a particular purpose, and has no obligation to provide support.

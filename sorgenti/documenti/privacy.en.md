@@ -3,7 +3,7 @@ This policy covers the turbofold.com website and the TurboFold app for Mac. Last
 
 ## In short
 - TurboFold does not ask you to sign up and shows no ads.
-- The app downloaded from turbofold.com collects anonymous usage statistics with PostHog. They are on by default and you can turn them off at any time.
+- The app downloaded from turbofold.com collects anonymous usage statistics with PostHog. They are always on.
 - Your files, passwords and accounts never reach the developer of TurboFold.
 - The website uses no cookies. It only remembers the language you choose, in your browser.
 - The website, the updates and the statistics rely on three providers, OVHcloud, GitHub and PostHog, which receive your IP address.
@@ -40,7 +40,7 @@ TurboFold works on your Mac. Its developer cannot see your files, their names or
 **Local memory.** TurboFold remembers on your Mac the folders you open most often, to suggest them in search. This list never leaves the Mac.
 
 ## Anonymous usage statistics
-The app downloaded from turbofold.com collects anonymous usage statistics with the PostHog service. They help us understand which features are used and what to improve. They are on by default. The App Store edition and versions up to 1.0 (build 224) send none.
+The app downloaded from turbofold.com collects anonymous usage statistics with the PostHog service. They help us understand which features are used and what to improve. They are always on. The App Store edition and versions up to 1.0 (build 224) send none.
 
 - **When they are sent.** One message at first launch. Then a single summary for each day you use the features we count, sent once the day is over.
 - **What they contain.** The TurboFold version, the macOS version and the language of the app. The summary adds how many times you used certain features (search, preview, FTP, cloud, ZIP, cart, disk map, disk space analysis, sync, TurboShot, help, pane layouts and grouping), how many errors occurred by category and how long you have been using the app, in ranges (for example 8-30 days).
@@ -48,9 +48,9 @@ The app downloaded from turbofold.com collects anonymous usage statistics with t
 - **Why they are anonymous.** We create no profile and give your Mac no fixed code: each message has a different random identifier, so two messages from the same Mac cannot be linked to each other.
 - **Who receives them.** PostHog, which processes them on behalf of the controller on servers in Frankfurt, Germany. Like any online service, it receives the IP address while the message is being sent; TurboFold asks it not to derive your location from it.
 - **For how long.** For as long as it is useful to compare versions of the app.
-- **How to turn them off.** In Settings → General → Privacy, turn off “Anonymous usage statistics”. From then on nothing is sent, and data waiting to be sent is deleted from the Mac.
+- **They cannot be turned off.** There is no switch in the app: Settings → General → Privacy explains what is sent.
 
-The legal basis is the legitimate interest in improving the app. Turning the statistics off is how you object to this processing, with no need to explain why.
+The legal basis is the legitimate interest in improving the app. If you have questions, or want to object to this processing, write to info@turbofold.com. The messages are not linked to you, so we cannot find the ones already received from your Mac.
 
 ## Google Drive
 Connecting Google Drive is optional and only happens if you turn it on.

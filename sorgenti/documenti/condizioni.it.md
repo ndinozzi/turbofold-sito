@@ -34,7 +34,7 @@ Con TurboShot decidi tu che cosa catturare e registrare. Prima di riprendere alt
 iCloud, Google Drive, Dropbox, Amazon S3 e i server a cui ti colleghi appartengono ai rispettivi fornitori e hanno condizioni proprie. L'autore non risponde dei loro costi, interruzioni o modifiche.
 
 ## Aggiornamenti
-TurboFold controlla se esistono nuove versioni e te le propone. L'app scaricata da turbofold.com raccoglie statistiche d'uso anonime con PostHog, che puoi spegnere: sono descritte nella [Informativa sulla privacy](https://turbofold.com/it/privacy/). Le funzioni possono cambiare. L'autore può interrompere lo sviluppo o la distribuzione: la copia che hai già installato potrai continuare a usarla, senza garanzia che funzioni con le versioni future di macOS.
+TurboFold controlla se esistono nuove versioni e te le propone. L'app scaricata da turbofold.com raccoglie statistiche d'uso anonime con PostHog, sempre attive: sono descritte nella [Informativa sulla privacy](https://turbofold.com/it/privacy/). Le funzioni possono cambiare. L'autore può interrompere lo sviluppo o la distribuzione: la copia che hai già installato potrai continuare a usarla, senza garanzia che funzioni con le versioni future di macOS.
 
 ## Garanzie e responsabilità
 TurboFold è offerto gratuitamente, così com'è. Nei limiti permessi dalla legge, l'autore non garantisce che sia privo di errori o adatto a uno scopo particolare, e non è obbligato a fornire assistenza.
