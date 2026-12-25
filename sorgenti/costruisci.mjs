@@ -10,7 +10,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 
 /* Lingue: ogni blocco «## codice|Nome» ha una riga per ogni chiave, nello stesso ordine.
    Italiano e inglese devono essere completi. Nelle altre lingue le righe in fondo possono mancare: al loro posto va l'inglese. */
-const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir t6 b6 ass demo2 k5 shT shB shGo shN s1b hubT hubB hubA lgA'.split(' ');
+const CHIAVI = 'navF navS support download coffee h1 sub req demo prT prB macL tfL panT panB copy move keyT keyB k1 k2 k3 k4 toolT t1 b1 t2 b2 t3 b3 t4 b4 t5 b5 styT styB safT s1 s2 s3 s4 dlT d1 d2 d3 dlN langN supT supB supN lang legal ph pri ter not dir t6 b6 ass cs demo2 k5 shT shB shGo shN s1b hubT hubB hubA lgA'.split(' ');
 const DESTRA = ['ar', 'he', 'fa', 'ur'];
 const LINGUE = fs.readdirSync(path.join(QUI, 'lingue')).sort().flatMap((f) => leggi('lingue/' + f).split(/^## /m).slice(1)).map((b) => {
   const [testa, ...righe] = b.trimEnd().split('\n'), [code, name] = testa.split('|'), rtl = DESTRA.includes(code);
